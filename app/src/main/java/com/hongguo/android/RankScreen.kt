@@ -1,5 +1,6 @@
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
@@ -32,7 +33,7 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.key
@@ -61,7 +62,7 @@ import java.util.Locale
 @Composable
 internal fun RankEntryButton(model: HongguoViewModel, tag: String) {
     IconButton(onClick = model::openRank, modifier = Modifier.testTag(tag)) {
-        Icon(AppIcons.Leaderboard, "榜单", tint = Ink)
+        Icon(AppIcons.Leaderboard, tr("榜单"), tint = Ink)
     }
 }
 
@@ -439,7 +440,7 @@ private fun ActorRankRow(entry: ActorRankEntry, onSearch: () -> Unit) {
                     Text(entry.description, color = Muted, fontSize = 12.sp, lineHeight = 17.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)
                 }
             }
-            Icon(AppIcons.Search, contentDescription = "搜索${entry.name}的作品", tint = Muted, modifier = Modifier.size(18.dp))
+            Icon(AppIcons.Search, contentDescription = tr("搜索${entry.name}的作品"), tint = Muted, modifier = Modifier.size(18.dp))
         }
     }
 }

@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 package com.hongguo.tv
 
+import com.hongguo.i18n.tr
 import android.view.KeyEvent
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedVisibility
@@ -22,7 +23,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Slider
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
@@ -127,7 +128,7 @@ private fun WatchDetail(state: HongguoUiState, model: HongguoViewModel, account:
                 ) {
                     AsyncImage(
                         model = detail?.cover ?: card.cover,
-                        contentDescription = card.title,
+                        contentDescription = tr(card.title),
                         modifier = Modifier.fillMaxSize(),
                         contentScale = ContentScale.Crop,
                     )
@@ -363,7 +364,7 @@ internal fun TvSpeedDialog(speed: Float, onSpeed: (Float) -> Unit, onDismiss: ()
                 modifier = Modifier
                     .fillMaxWidth()
                     .testTag("tv_speed_slider")
-                    .semantics { contentDescription = "播放倍速"; stateDescription = speedLabel(value) }
+                    .semantics { contentDescription = tr("播放倍速"); stateDescription = tr(speedLabel(value)) }
                     .focusRequester(slider)
                     .onFocusChanged { focused = it.isFocused }
                     .border(2.5.dp, if (focused) TvPalette.FocusRing else TvPalette.Line, RoundedCornerShape(10.dp))

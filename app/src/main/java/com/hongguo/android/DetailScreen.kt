@@ -1,5 +1,6 @@
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import android.os.Build
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
@@ -43,7 +44,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.LocalTextStyle
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.window.DialogWindowProvider
@@ -114,7 +115,7 @@ internal fun FollowSeriesButton(
         shape = CircleShape,
         color = if (following) Cream else SoftOrange,
         modifier = Modifier.testTag("follow_toggle").semantics {
-            contentDescription = if (following) "取消追更" else "追更"
+            contentDescription = tr(if (following) "取消追更" else "追更")
         },
     ) {
         Row(
@@ -373,7 +374,7 @@ private fun CinemaDetailContent(
                                 if (coverUrl.isNotBlank()) {
                                     AsyncImage(
                                         model = ImageRequest.Builder(LocalContext.current).data(coverUrl).crossfade(true).build(),
-                                        contentDescription = "$title 完整海报",
+                                        contentDescription = tr("$title 完整海报"),
                                         contentScale = ContentScale.Fit,
                                         onSuccess = { result ->
                                             val w = result.painter.intrinsicSize.width
@@ -534,7 +535,7 @@ private fun CinemaDetailContent(
                     .background(Color.Black.copy(alpha = 0.36f))
                     .testTag("detail_back"),
             ) {
-                Icon(AppIcons.ArrowBack, contentDescription = "返回", tint = Color.White)
+                Icon(AppIcons.ArrowBack, contentDescription = tr("返回"), tint = Color.White)
             }
 
             // Keep light status-bar icons while the blurred backdrop or landscape poster lightbox is behind the bar.
@@ -673,7 +674,7 @@ private fun DetailActions(
             modifier = Modifier
                 .heightIn(min = 48.dp)
                 .testTag("favorite_toggle")
-                .semantics { contentDescription = favoriteLabel },
+                .semantics { contentDescription = tr(favoriteLabel) },
         ) {
             Row(
                 modifier = Modifier.padding(horizontal = 14.dp, vertical = 12.dp),
@@ -844,7 +845,7 @@ private fun LazyListScope.detailEpisodes(
                     shape = RoundedCornerShape(10.dp),
                     color = if (selected) Orange else Cream,
                     modifier = Modifier.weight(1f).heightIn(min = 44.dp).testTag("episode_$index")
-                        .semantics { if (newEpisode) stateDescription = if (cached) "新集，已缓存" else "新集" },
+                        .semantics { if (newEpisode) stateDescription = tr(if (cached) "新集，已缓存" else "新集") },
                 ) {
                     Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
                         Text(
@@ -904,7 +905,7 @@ private fun DetailPosterLightbox(url: String, title: String, wide: Boolean, onDi
                 ) {
                     AsyncImage(
                         model = ImageRequest.Builder(LocalContext.current).data(url).crossfade(true).build(),
-                        contentDescription = "$title 原图海报",
+                        contentDescription = tr("$title 原图海报"),
                         contentScale = ContentScale.Fit,
                         modifier = Modifier.fillMaxSize(),
                     )
@@ -927,7 +928,7 @@ private fun DetailPosterLightbox(url: String, title: String, wide: Boolean, onDi
                     ) {
                         AsyncImage(
                             model = ImageRequest.Builder(LocalContext.current).data(url).crossfade(true).build(),
-                            contentDescription = "$title 原图海报",
+                            contentDescription = tr("$title 原图海报"),
                             contentScale = ContentScale.Fit,
                             modifier = Modifier
                                 .fillMaxWidth()
@@ -950,7 +951,7 @@ private fun DetailPosterLightbox(url: String, title: String, wide: Boolean, onDi
                             .clip(CircleShape)
                             .background(Color.White.copy(alpha = 0.14f)),
                     ) {
-                        Icon(AppIcons.Close, contentDescription = "关闭原图", tint = Color.White)
+                        Icon(AppIcons.Close, contentDescription = tr("关闭原图"), tint = Color.White)
                     }
                 }
             }
@@ -985,7 +986,7 @@ internal fun CastSection(cast: List<CastMember>) {
                         if (member.avatar.isNotBlank()) {
                             AsyncImage(
                                 model = ImageRequest.Builder(LocalContext.current).data(member.avatar).crossfade(true).build(),
-                                contentDescription = member.name,
+                                contentDescription = tr(member.name),
                                 contentScale = ContentScale.Crop,
                                 modifier = Modifier.fillMaxSize().clip(CircleShape),
                             )

@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateFloatAsState
@@ -43,7 +44,7 @@ import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Switch
 import androidx.compose.material3.SwitchDefaults
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
@@ -101,15 +102,15 @@ internal fun DanmakuControl(enabled: Boolean, settingsOpen: Boolean, onToggle: (
     val toggleLabel = if (enabled) "关闭弹幕" else "开启弹幕"
     Box(Modifier.size(44.dp).playerControlBackground(enabled)
         .testTag("player_danmaku")
-        .clickable(onClickLabel = toggleLabel, onClick = onToggle)
-        .semantics { contentDescription = toggleLabel },
+        .clickable(onClickLabel = tr(toggleLabel), onClick = onToggle)
+        .semantics { contentDescription = tr(toggleLabel) },
         contentAlignment = Alignment.Center) {
         DanmakuGlyph(enabled, if (enabled) PlayerOverlayAccent else Color.White, Modifier.size(26.dp))
     }
     Box(Modifier.size(44.dp).playerControlBackground(settingsOpen)
         .testTag("player_danmaku_settings")
-        .clickable(onClickLabel = "弹幕设置", onClick = onSettings)
-        .semantics { contentDescription = "弹幕设置" },
+        .clickable(onClickLabel = tr("弹幕设置"), onClick = onSettings)
+        .semantics { contentDescription = tr("弹幕设置") },
         contentAlignment = Alignment.Center) {
         DanmakuGlyph(true, if (settingsOpen) PlayerOverlayAccent else Color.White, Modifier.size(26.dp), settings = true)
     }
@@ -180,12 +181,12 @@ internal fun DanmakuSettingsPanel(
                         .clip(RoundedCornerShape(9.dp))
                         .background(Color.White.copy(alpha = .08f))
                         .border(1.dp, Color.White.copy(alpha = .09f), RoundedCornerShape(9.dp))
-                        .clickable(onClickLabel = "恢复弹幕默认设置") {
+                        .clickable(onClickLabel = tr("恢复弹幕默认设置")) {
                             // 只重置显示参数，开关状态和屏蔽词列表保持用户当前的选择。
                             onChange(DanmakuSettings(enabled = settings.enabled, blockedWords = settings.blockedWords))
                         }
                         .testTag("player_danmaku_reset")
-                        .semantics { contentDescription = "恢复弹幕默认设置" },
+                        .semantics { contentDescription = tr("恢复弹幕默认设置") },
                     contentAlignment = Alignment.Center,
                 ) {
                     Icon(
@@ -200,7 +201,7 @@ internal fun DanmakuSettingsPanel(
                     onCheckedChange = { onChange(settings.copy(enabled = it)) },
                     modifier = Modifier.height(if (compact && shortPlayerWindow()) 36.dp else 48.dp)
                         .scale(.80f).testTag("player_danmaku_switch")
-                        .semantics { contentDescription = "显示弹幕" },
+                        .semantics { contentDescription = tr("显示弹幕") },
                     colors = SwitchDefaults.colors(
                         checkedThumbColor = Color.White,
                         checkedTrackColor = PlayerOverlayAccent,
@@ -661,7 +662,7 @@ private fun DanmakuSliderRow(
                                     lastEmitted = index
                                     onSelect(index)
                                 }
-                                .semantics { contentDescription = "$label $optionText" },
+                                .semantics { contentDescription = tr("$label $optionText") },
                         )
                     }
                 }
@@ -801,7 +802,7 @@ private fun DanmakuBlocklistTab(
                     .height(32.dp)
                     .clip(RoundedCornerShape(9.dp))
                     .background(if (canAdd) PlayerOverlayAccent else Color.White.copy(alpha = .10f))
-                    .clickable(enabled = canAdd, onClickLabel = "添加屏蔽词") { addWords() }
+                    .clickable(enabled = canAdd, onClickLabel = tr("添加屏蔽词")) { addWords() }
                     .padding(horizontal = 13.dp)
                     .testTag("player_danmaku_block_add"),
                 contentAlignment = Alignment.Center,
@@ -851,7 +852,7 @@ private fun DanmakuBlocklistTab(
                     fontWeight = FontWeight.Medium,
                     modifier = Modifier
                         .clip(RoundedCornerShape(6.dp))
-                        .clickable(onClickLabel = "清空弹幕屏蔽词") { onChange(emptyList()) }
+                        .clickable(onClickLabel = tr("清空弹幕屏蔽词")) { onChange(emptyList()) }
                         .padding(horizontal = 6.dp, vertical = 3.dp)
                         .testTag("player_danmaku_block_clear"),
                 )
@@ -887,7 +888,7 @@ private fun DanmakuBlocklistTab(
                             .clip(RoundedCornerShape(999.dp))
                             .background(Color.White.copy(alpha = .10f))
                             .border(1.dp, Color.White.copy(alpha = .12f), RoundedCornerShape(999.dp))
-                            .clickable(onClickLabel = "移除屏蔽词 $word") {
+                            .clickable(onClickLabel = tr("移除屏蔽词 $word")) {
                                 onChange(words.filterNot { it == word })
                             }
                             .padding(start = 11.dp, end = 8.dp, top = 5.dp, bottom = 5.dp),

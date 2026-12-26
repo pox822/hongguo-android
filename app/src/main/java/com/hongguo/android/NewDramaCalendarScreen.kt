@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
@@ -37,7 +38,7 @@ import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -77,7 +78,7 @@ import java.util.Calendar
 @Composable
 internal fun NewDramaCalendarEntryButton(model: HongguoViewModel, tag: String) {
     IconButton(onClick = model::openNewDramaCalendar, modifier = Modifier.testTag(tag)) {
-        Icon(AppIcons.CalendarMonth, "新剧上新日历", tint = Ink)
+        Icon(AppIcons.CalendarMonth, tr("新剧上新日历"), tint = Ink)
     }
 }
 
@@ -219,7 +220,7 @@ internal fun NewDramaCalendarScreen(
                             .clickable(enabled = !feed.loading, role = Role.Button) { loadFeed() },
                         contentAlignment = Alignment.Center,
                     ) {
-                        Icon(AppIcons.Refresh, contentDescription = "刷新新剧", tint = ink, modifier = Modifier.size(18.dp))
+                        Icon(AppIcons.Refresh, contentDescription = tr("刷新新剧"), tint = ink, modifier = Modifier.size(18.dp))
                     }
                 }
             } else {

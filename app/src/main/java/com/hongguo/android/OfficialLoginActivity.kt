@@ -1,5 +1,6 @@
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import android.annotation.SuppressLint
 import android.app.ActivityManager
 import android.content.Context
@@ -94,21 +95,21 @@ class OfficialLoginActivity : ComponentActivity() {
             setPadding(dp(12), dp(8), dp(12), dp(8))
         }
         bar.addView(Button(this).apply {
-            text = "返回"
-            contentDescription = "取消官网登录"
+            text = tr("返回")
+            contentDescription = tr("取消官网登录")
             styleLoginButton(this)
             setOnClickListener { closeLogin(null) }
         })
         bar.addView(TextView(this).apply {
-            text = "红果官网登录"
+            text = tr("红果官网登录")
             textSize = 17f
             setTextColor(Color.rgb(41, 36, 33))
             typeface = Typeface.create("sans-serif", Typeface.BOLD)
             gravity = android.view.Gravity.CENTER
         }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
         complete = Button(this).apply {
-            text = "完成登录"
-            contentDescription = "完成官网登录并确认账号"
+            text = tr("完成登录")
+            contentDescription = tr("完成官网登录并确认账号")
             isEnabled = false
             styleLoginButton(this, prominent = true)
             setOnClickListener { finishWithOfficialSession() }
@@ -116,15 +117,15 @@ class OfficialLoginActivity : ComponentActivity() {
         bar.addView(complete)
         root.addView(bar)
         status = TextView(this).apply {
-            text = "在官网完成登录后，点“完成登录”返回确认。页面可双指放大。"
+            text = tr("在官网完成登录后，点“完成登录”返回确认。页面可双指放大。")
             textSize = 14f
             setTextColor(Color.rgb(107, 98, 92))
             setPadding(dp(20), dp(8), dp(20), dp(12))
         }
         root.addView(status)
         openLogin = Button(this).apply {
-            text = "打开官网登录窗口"
-            contentDescription = "打开官网的手机号或扫码登录窗口"
+            text = tr("打开官网登录窗口")
+            contentDescription = tr("打开官网的手机号或扫码登录窗口")
             isEnabled = false
             styleLoginButton(this)
             setOnClickListener { openOfficialLoginDialog() }
@@ -276,7 +277,7 @@ class OfficialLoginActivity : ComponentActivity() {
     }
 
     private fun showStatus(message: String) {
-        runOnUiThread { if (!closing) status.text = message }
+        runOnUiThread { if (!closing) status.text = tr(message) }
     }
 
     override fun onConfigurationChanged(newConfig: android.content.res.Configuration) {

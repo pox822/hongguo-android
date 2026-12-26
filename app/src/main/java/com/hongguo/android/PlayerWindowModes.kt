@@ -1,5 +1,6 @@
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import android.app.Activity
 import android.app.PendingIntent
 import android.app.PictureInPictureParams
@@ -23,7 +24,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
@@ -86,7 +87,7 @@ internal fun backReturnsToPortrait(requestedOrientation: Int?): Boolean =
 internal fun FullScreenWatchButton(onClick: () -> Unit, overPicture: Boolean, modifier: Modifier = Modifier) {
     val background = if (overPicture) Color.Black.copy(alpha = .55f) else Color.White.copy(alpha = .14f)
     Surface(onClick = onClick, color = background, contentColor = Color.White, shape = RoundedCornerShape(8.dp),
-        modifier = modifier.testTag("player_full_screen").semantics { role = Role.Button; contentDescription = "全屏观看" }) {
+        modifier = modifier.testTag("player_full_screen").semantics { role = Role.Button; contentDescription = tr("全屏观看") }) {
         Row(Modifier.padding(horizontal = 13.dp, vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
             Icon(AppIcons.ScreenRotation, null, modifier = Modifier.size(17.dp))
             Spacer(Modifier.width(6.dp))

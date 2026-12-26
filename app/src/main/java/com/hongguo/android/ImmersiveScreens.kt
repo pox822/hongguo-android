@@ -1,5 +1,6 @@
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import android.util.Log
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedContent
@@ -67,7 +68,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.widthIn
@@ -382,7 +383,7 @@ internal fun ImmersiveHome(
             verticalAlignment = Alignment.CenterVertically,
         ) {
             IconButton(onClick = model::refreshHome, modifier = Modifier.testTag("immersive_refresh")) {
-                Icon(AppIcons.Refresh, "刷新${state.homeFeed.channelLabel}", tint = Color.White.copy(alpha = 0.92f))
+                Icon(AppIcons.Refresh, tr("刷新${state.homeFeed.channelLabel}"), tint = Color.White.copy(alpha = 0.92f))
             }
 
             Box(modifier = Modifier.weight(1f), contentAlignment = Alignment.Center) {
@@ -424,7 +425,7 @@ internal fun ImmersiveHome(
                 PlaybackSoundButton(state.playbackMuted, model::setSessionSoundEnabled, "immersive_sound")
             }
             IconButton(onClick = { model.selectTab(AppTab.SEARCH) }, modifier = Modifier.testTag("immersive_search")) {
-                Icon(AppIcons.Search, "搜索", tint = Color.White.copy(alpha = 0.92f))
+                Icon(AppIcons.Search, tr("搜索"), tint = Color.White.copy(alpha = 0.92f))
             }
         }
     }
@@ -536,7 +537,7 @@ private fun ImmersiveFeedPage(card: DramaCard, page: Int, favorite: Boolean, wat
         if (commentsVisible) {
             Box(Modifier.fillMaxSize().testTag("immersive_comment_video")
                 .clickable(interactionSource = null, indication = null, role = Role.Button, onClick = onDismissComments)
-                .semantics { contentDescription = "关闭评论" })
+                .semantics { contentDescription = tr("关闭评论") })
             return@BoxWithConstraints
         }
         // Tap pauses / resumes and holding either side plays at 2×, as in the full player; the buttons drawn above
@@ -562,7 +563,7 @@ private fun ImmersiveFeedPage(card: DramaCard, page: Int, favorite: Boolean, wat
                     .border(0.75.dp, Color.White.copy(alpha = 0.24f), CircleShape),
                 contentAlignment = Alignment.Center,
             ) {
-                Icon(AppIcons.Play, "已暂停", Modifier.size(36.dp), tint = Color.White.copy(alpha = .94f))
+                Icon(AppIcons.Play, tr("已暂停"), Modifier.size(36.dp), tint = Color.White.copy(alpha = .94f))
             }
         }
         Box(Modifier.fillMaxWidth().height(topScrim).background(Brush.verticalGradient(
@@ -643,7 +644,7 @@ private fun FeedTitle(card: DramaCard, page: Int, roomy: Boolean, onOpenDetail: 
     Row(
         modifier = Modifier
             .clip(RoundedCornerShape(10.dp))
-            .clickable(role = Role.Button, onClickLabel = "查看详情", onClick = onOpenDetail)
+            .clickable(role = Role.Button, onClickLabel = tr("查看详情"), onClick = onOpenDetail)
             .testTag("immersive_detail_$page")
             .padding(end = 2.dp, top = 1.dp, bottom = 1.dp),
         verticalAlignment = Alignment.CenterVertically,
@@ -710,21 +711,21 @@ private fun FeedActionRail(card: DramaCard, page: Int, favorite: Boolean, previe
         VideoRailAction(
             icon = if (favorite) AppIcons.StarFilled else AppIcons.Star,
             label = formatRailCount(favoriteCount, if (favorite) "已收藏" else "收藏"),
-            contentDescription = if (favorite) "取消收藏" else "收藏",
+            contentDescription = tr(if (favorite) "取消收藏" else "收藏"),
             highlighted = favorite,
             tag = "immersive_favorite_$page",
         ) { model.toggleFavorite(card) }
         VideoRailAction(
             icon = AppIcons.Comment,
             label = formatRailCount(commentCount, "评论"),
-            contentDescription = "评论",
+            contentDescription = tr("评论"),
             tag = "immersive_comments_$page",
             onClick = onOpenComments,
         )
         VideoRailAction(
             icon = AppIcons.Grid,
             label = "选集",
-            contentDescription = "选集",
+            contentDescription = tr("选集"),
             tag = "immersive_episodes_$page",
         ) { model.openDrama(card) }
     }
@@ -843,8 +844,8 @@ internal fun VideoRailAction(
         Modifier
             .widthIn(min = 48.dp)
             .clip(RoundedCornerShape(12.dp))
-            .clickable(enabled = enabled, role = Role.Button, onClickLabel = contentDescription, onClick = onClick)
-            .semantics { this.contentDescription = contentDescription }
+            .clickable(enabled = enabled, role = Role.Button, onClickLabel = tr(contentDescription), onClick = onClick)
+            .semantics { this.contentDescription = tr(contentDescription) }
             .testTag(tag)
             .padding(horizontal = 6.dp, vertical = 4.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
@@ -1100,7 +1101,7 @@ internal fun ImmersiveLibrary(state: HongguoUiState, model: HongguoViewModel, ac
 @Composable
 internal fun RemoveBadge(description: String, modifier: Modifier, onClick: () -> Unit) {
     // 48dp touch target around a 32dp badge, so a near miss does not open (and auto-play) the poster underneath.
-    Box(modifier.size(48.dp).clickable(role = Role.Button, onClick = onClick).semantics { contentDescription = description },
+    Box(modifier.size(48.dp).clickable(role = Role.Button, onClick = onClick).semantics { contentDescription = tr(description) },
         contentAlignment = Alignment.Center) {
         Box(Modifier.size(32.dp).clip(CircleShape).background(Color.Black.copy(alpha = .6f)), contentAlignment = Alignment.Center) {
             Icon(AppIcons.Close, null, tint = Color.White, modifier = Modifier.size(18.dp))

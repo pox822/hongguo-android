@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import android.app.Notification
 import android.app.NotificationChannel
 import android.app.NotificationManager
@@ -253,8 +254,8 @@ class BackgroundPlaybackService : Service() {
         )
         val builder = Notification.Builder(this, CHANNEL_ID)
             .setSmallIcon(R.mipmap.ic_launcher)
-            .setContentTitle(title)
-            .setContentText(subtitle)
+            .setContentTitle(tr(title))
+            .setContentText(tr(subtitle))
             .setContentIntent(contentPending)
             .setOngoing(playing)
             .setOnlyAlertOnce(true)
@@ -267,7 +268,7 @@ class BackgroundPlaybackService : Service() {
             builder.addAction(
                 Notification.Action.Builder(
                     Icon.createWithResource(this, android.R.drawable.ic_media_previous),
-                    "上一集",
+                    tr("上一集"),
                     serviceAction(ACTION_PREV, 1),
                 ).build()
             )
@@ -276,7 +277,7 @@ class BackgroundPlaybackService : Service() {
         builder.addAction(
             Notification.Action.Builder(
                 Icon.createWithResource(this, if (playing) android.R.drawable.ic_media_pause else android.R.drawable.ic_media_play),
-                if (playing) "暂停" else "播放",
+                tr(if (playing) "暂停" else "播放"),
                 serviceAction(ACTION_TOGGLE, 2),
             ).build()
         )
@@ -285,7 +286,7 @@ class BackgroundPlaybackService : Service() {
             builder.addAction(
                 Notification.Action.Builder(
                     Icon.createWithResource(this, android.R.drawable.ic_media_next),
-                    "下一集",
+                    tr("下一集"),
                     serviceAction(ACTION_NEXT, 3),
                 ).build()
             )
@@ -294,7 +295,7 @@ class BackgroundPlaybackService : Service() {
         builder.addAction(
             Notification.Action.Builder(
                 Icon.createWithResource(this, android.R.drawable.ic_menu_close_clear_cancel),
-                "停止",
+                tr("停止"),
                 serviceAction(ACTION_STOP, 4),
             ).build()
         )
@@ -315,13 +316,12 @@ class BackgroundPlaybackService : Service() {
 
     private fun ensureChannel() {
         val manager = getSystemService(NotificationManager::class.java) ?: return
-        if (manager.getNotificationChannel(CHANNEL_ID) != null) return
         val channel = NotificationChannel(
             CHANNEL_ID,
-            "后台听剧播放",
+            tr("后台听剧播放"),
             NotificationManager.IMPORTANCE_LOW,
         ).apply {
-            description = "开启后台播放后，在锁屏与通知栏控制短剧播放"
+            description = tr("开启后台播放后，在锁屏与通知栏控制短剧播放")
             setShowBadge(false)
         }
         manager.createNotificationChannel(channel)

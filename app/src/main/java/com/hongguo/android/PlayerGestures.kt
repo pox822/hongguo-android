@@ -1,5 +1,6 @@
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
@@ -42,7 +43,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.Stable
@@ -442,7 +443,7 @@ internal fun PlayerLockButton(locked: Boolean, modifier: Modifier, onClick: () -
         Box(Modifier.size(SideButtonDiameter).sideControlBackground(), contentAlignment = Alignment.Center) {
             Icon(
                 imageVector = if (locked) AppIcons.Lock else AppIcons.LockOpen,
-                contentDescription = if (locked) "解锁" else "锁屏",
+                contentDescription = tr(if (locked) "解锁" else "锁屏"),
                 modifier = Modifier.size(SideIconSize),
                 tint = Color.White,
             )
@@ -691,7 +692,7 @@ private fun PlayerLevelSideControl(
                             .padding(bottom = 12.dp)
                             .testTag("${control.tag}_slider")
                             .semantics(mergeDescendants = true) {
-                                contentDescription = control.label
+                                contentDescription = tr(control.label)
                                 progressBarRangeInfo = ProgressBarRangeInfo(displayedLevel, 0f..1f)
                                 setProgress { target ->
                                     latestOnLevelChange(control, target.coerceIn(0f, 1f))
@@ -795,7 +796,7 @@ private fun PlayerLevelSideControl(
                     .testTag(control.tag)
                     .semantics {
                         role = Role.Button
-                        contentDescription = "${if (expanded) "关闭" else "调节"}${control.label}"
+                        contentDescription = tr("${if (expanded) "关闭" else "调节"}${control.label}")
                         onClick {
                             latestOnToggle(control)
                             true
@@ -968,7 +969,7 @@ internal fun PlayerGestureHud(
             .background(Color.Black.copy(alpha = 0.62f))
             .padding(horizontal = 18.dp, vertical = 12.dp)
             .testTag("player_gesture_hud")
-            .semantics { contentDescription = "$label $percent%" },
+            .semantics { contentDescription = tr("$label $percent%") },
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(8.dp),
     ) {
@@ -1053,13 +1054,13 @@ internal fun PlayerSystemStatusIndicator(modifier: Modifier = Modifier) {
 
     val clockText = remember(nowMillis) { formatPlayerClock(nowMillis) }
     val statusDescription = buildString {
-        append("当前时间 ")
+        append(tr("当前时间 "))
         append(clockText)
         if (batteryPercent >= 0) {
-            append("，电量 ")
+            append(tr("，电量 "))
             append(batteryPercent)
             append('%')
-            if (charging) append("，充电中")
+            if (charging) append(tr("，充电中"))
         }
     }
 
@@ -1069,7 +1070,7 @@ internal fun PlayerSystemStatusIndicator(modifier: Modifier = Modifier) {
             .background(Color.White.copy(alpha = 0.12f))
             .padding(horizontal = 9.dp, vertical = 4.dp)
             .testTag("player_system_status")
-            .semantics(mergeDescendants = true) { contentDescription = statusDescription },
+            .semantics(mergeDescendants = true) { contentDescription = tr(statusDescription) },
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(7.dp),
     ) {

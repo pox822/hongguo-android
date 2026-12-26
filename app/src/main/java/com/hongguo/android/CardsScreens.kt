@@ -1,5 +1,6 @@
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -42,7 +43,7 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
@@ -175,7 +176,7 @@ private fun CardsHomeSearch(ranked: DramaCard?, model: HongguoViewModel) {
                 maxLines = 1, overflow = TextOverflow.Ellipsis)
         }
         IconButton(onClick = { model.openPlayHistory() }, modifier = Modifier.testTag("cards_history")) {
-            Icon(AppIcons.History, "观看历史", tint = Ink)
+            Icon(AppIcons.History, tr("观看历史"), tint = Ink)
         }
     }
 }

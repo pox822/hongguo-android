@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
@@ -56,7 +57,7 @@ import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
 import androidx.compose.material3.SwitchDefaults
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
@@ -145,7 +146,7 @@ internal fun DownloadEpisodePicker(
             try {
                 val count = manager.enqueue(detail, selection, chosenQuality)
                 val message = if (count > 0) "已将 $count 集加入离线缓存" else "所选剧集已在缓存队列或已完成"
-                Toast.makeText(context, message, Toast.LENGTH_SHORT).show()
+                Toast.makeText(context, tr(message), Toast.LENGTH_SHORT).show()
                 onDismiss()
             } catch (cancelled: CancellationException) {
                 throw cancelled
@@ -190,7 +191,7 @@ internal fun DownloadEpisodePicker(
                     )
                 }
                 IconButton(enabled = !busy, onClick = onDismiss, modifier = Modifier.size(32.dp)) {
-                    Icon(AppIcons.Close, contentDescription = "关闭", tint = Muted, modifier = Modifier.size(18.dp))
+                    Icon(AppIcons.Close, contentDescription = tr("关闭"), tint = Muted, modifier = Modifier.size(18.dp))
                 }
             }
 
@@ -359,7 +360,7 @@ internal fun DownloadEpisodePicker(
                                         selectedIds = if (checked) (selectedIds + episode.id).distinct() else selectedIds - episode.id
                                     },
                                 )
-                                .semantics { contentDescription = "第 ${episode.index} 集" }
+                                .semantics { contentDescription = tr("第 ${episode.index} 集") }
                                 .heightIn(min = 48.dp)
                                 .padding(vertical = 6.dp, horizontal = 2.dp),
                             contentAlignment = Alignment.Center,
@@ -557,7 +558,7 @@ internal fun DownloadManagerScreen(
                         .testTag("downloads_open_settings"),
                     contentAlignment = Alignment.Center,
                 ) {
-                    Icon(AppIcons.Settings, contentDescription = "下载设置", tint = Ink, modifier = Modifier.size(18.dp))
+                    Icon(AppIcons.Settings, contentDescription = tr("下载设置"), tint = Ink, modifier = Modifier.size(18.dp))
                 }
             }
         }
@@ -766,14 +767,14 @@ internal fun DownloadManagerScreen(
                                 ViewModePill(
                                     icon = AppIcons.FormatListBulleted,
                                     selected = !gridView,
-                                    contentDescription = "列表视图",
+                                    contentDescription = tr("列表视图"),
                                     tag = "download_view_list",
                                     onClick = { gridView = false },
                                 )
                                 ViewModePill(
                                     icon = AppIcons.Grid,
                                     selected = gridView,
-                                    contentDescription = "网格视图",
+                                    contentDescription = tr("网格视图"),
                                     tag = "download_view_grid",
                                     onClick = { gridView = true },
                                 )
@@ -1126,11 +1127,11 @@ private fun SeriesDetailHeroCard(
                         .size(40.dp)
                         .clip(RoundedCornerShape(12.dp))
                         .background(Cream)
-                        .clickable(role = Role.Button, onClickLabel = "删除整剧", onClick = onDeleteSeries)
+                        .clickable(role = Role.Button, onClickLabel = tr("删除整剧"), onClick = onDeleteSeries)
                         .testTag("download_series_delete"),
                     contentAlignment = Alignment.Center,
                 ) {
-                    Icon(AppIcons.Delete, contentDescription = "删除整剧", tint = StatusWarn, modifier = Modifier.size(18.dp))
+                    Icon(AppIcons.Delete, contentDescription = tr("删除整剧"), tint = StatusWarn, modifier = Modifier.size(18.dp))
                 }
             }
 
@@ -1167,11 +1168,11 @@ private fun ViewModePill(
             .size(28.dp)
             .clip(CircleShape)
             .background(if (selected) CardSurface else Color.Transparent)
-            .clickable(role = Role.Button, onClickLabel = contentDescription, onClick = onClick)
+            .clickable(role = Role.Button, onClickLabel = tr(contentDescription), onClick = onClick)
             .testTag(tag),
         contentAlignment = Alignment.Center,
     ) {
-        Icon(icon, contentDescription = contentDescription, tint = if (selected) AccentInk else Muted, modifier = Modifier.size(15.dp))
+        Icon(icon, contentDescription = tr(contentDescription), tint = if (selected) AccentInk else Muted, modifier = Modifier.size(15.dp))
     }
 }
 
@@ -1453,7 +1454,7 @@ private fun CompletedEpisodeRow(
                 contentAlignment = Alignment.Center,
             ) {
                 if (isPlaying) {
-                    Icon(AppIcons.PlayFilled, contentDescription = "正在播放", tint = OnOrange, modifier = Modifier.size(18.dp))
+                    Icon(AppIcons.PlayFilled, contentDescription = tr("正在播放"), tint = OnOrange, modifier = Modifier.size(18.dp))
                 } else {
                     Text(
                         item.episode.index.toString().padStart(2, '0'),
@@ -1503,20 +1504,20 @@ private fun CompletedEpisodeRow(
                             .size(32.dp)
                             .clip(CircleShape)
                             .background(Cream)
-                            .clickable(role = Role.Button, onClickLabel = "删除第 ${item.episode.index} 集", onClick = onDelete),
+                            .clickable(role = Role.Button, onClickLabel = tr("删除第 ${item.episode.index} 集"), onClick = onDelete),
                         contentAlignment = Alignment.Center,
                     ) {
-                        Icon(AppIcons.Delete, contentDescription = "删除", tint = Muted, modifier = Modifier.size(15.dp))
+                        Icon(AppIcons.Delete, contentDescription = tr("删除"), tint = Muted, modifier = Modifier.size(15.dp))
                     }
                     Box(
                         modifier = Modifier
                             .size(32.dp)
                             .clip(CircleShape)
                             .background(SoftOrange)
-                            .clickable(role = Role.Button, onClickLabel = "播放第 ${item.episode.index} 集", onClick = onPlay),
+                            .clickable(role = Role.Button, onClickLabel = tr("播放第 ${item.episode.index} 集"), onClick = onPlay),
                         contentAlignment = Alignment.Center,
                     ) {
-                        Icon(AppIcons.PlayFilled, contentDescription = "播放", tint = AccentInk, modifier = Modifier.size(15.dp))
+                        Icon(AppIcons.PlayFilled, contentDescription = tr("播放"), tint = AccentInk, modifier = Modifier.size(15.dp))
                     }
                 }
             }
@@ -1690,38 +1691,38 @@ private fun ActiveDownloadTaskRow(
                         DownloadState.QUEUED, DownloadState.DOWNLOADING -> {
                             Box(
                                 Modifier.size(32.dp).clip(CircleShape).background(SoftOrange)
-                                    .clickable(role = Role.Button, onClickLabel = "暂停", onClick = onPause),
+                                    .clickable(role = Role.Button, onClickLabel = tr("暂停"), onClick = onPause),
                                 contentAlignment = Alignment.Center,
-                            ) { Icon(AppIcons.Pause, contentDescription = "暂停", tint = AccentInk, modifier = Modifier.size(16.dp)) }
+                            ) { Icon(AppIcons.Pause, contentDescription = tr("暂停"), tint = AccentInk, modifier = Modifier.size(16.dp)) }
                             Box(
                                 Modifier.size(32.dp).clip(CircleShape).background(Cream)
-                                    .clickable(role = Role.Button, onClickLabel = "取消", onClick = onCancel),
+                                    .clickable(role = Role.Button, onClickLabel = tr("取消"), onClick = onCancel),
                                 contentAlignment = Alignment.Center,
-                            ) { Icon(AppIcons.Close, contentDescription = "取消", tint = Muted, modifier = Modifier.size(15.dp)) }
+                            ) { Icon(AppIcons.Close, contentDescription = tr("取消"), tint = Muted, modifier = Modifier.size(15.dp)) }
                         }
                         DownloadState.PAUSED -> {
                             Box(
                                 Modifier.size(32.dp).clip(CircleShape).background(SoftOrange)
-                                    .clickable(role = Role.Button, onClickLabel = "继续", onClick = onResume),
+                                    .clickable(role = Role.Button, onClickLabel = tr("继续"), onClick = onResume),
                                 contentAlignment = Alignment.Center,
-                            ) { Icon(AppIcons.PlayFilled, contentDescription = "继续", tint = AccentInk, modifier = Modifier.size(15.dp)) }
+                            ) { Icon(AppIcons.PlayFilled, contentDescription = tr("继续"), tint = AccentInk, modifier = Modifier.size(15.dp)) }
                             Box(
                                 Modifier.size(32.dp).clip(CircleShape).background(Cream)
-                                    .clickable(role = Role.Button, onClickLabel = "移除", onClick = onDelete),
+                                    .clickable(role = Role.Button, onClickLabel = tr("移除"), onClick = onDelete),
                                 contentAlignment = Alignment.Center,
-                            ) { Icon(AppIcons.Delete, contentDescription = "移除", tint = Muted, modifier = Modifier.size(15.dp)) }
+                            ) { Icon(AppIcons.Delete, contentDescription = tr("移除"), tint = Muted, modifier = Modifier.size(15.dp)) }
                         }
                         DownloadState.FAILED, DownloadState.CANCELLED -> {
                             Box(
                                 Modifier.size(32.dp).clip(CircleShape).background(SoftOrange)
-                                    .clickable(role = Role.Button, onClickLabel = "重试", onClick = onRetry),
+                                    .clickable(role = Role.Button, onClickLabel = tr("重试"), onClick = onRetry),
                                 contentAlignment = Alignment.Center,
-                            ) { Icon(AppIcons.Refresh, contentDescription = "重试", tint = AccentInk, modifier = Modifier.size(16.dp)) }
+                            ) { Icon(AppIcons.Refresh, contentDescription = tr("重试"), tint = AccentInk, modifier = Modifier.size(16.dp)) }
                             Box(
                                 Modifier.size(32.dp).clip(CircleShape).background(Cream)
-                                    .clickable(role = Role.Button, onClickLabel = "移除", onClick = onDelete),
+                                    .clickable(role = Role.Button, onClickLabel = tr("移除"), onClick = onDelete),
                                 contentAlignment = Alignment.Center,
-                            ) { Icon(AppIcons.Delete, contentDescription = "移除", tint = Muted, modifier = Modifier.size(15.dp)) }
+                            ) { Icon(AppIcons.Delete, contentDescription = tr("移除"), tint = Muted, modifier = Modifier.size(15.dp)) }
                         }
                         DownloadState.COMPLETED -> {}
                     }

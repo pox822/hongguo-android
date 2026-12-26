@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import android.view.KeyEvent
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
@@ -15,7 +16,7 @@ import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
@@ -263,7 +264,7 @@ private fun WatchHeatmap(
                     onClick = { onPick(shown.minusDays(1)) }, enabled = previous,
                     modifier = controls.testTag("my_watch_heatmap_previous"),
                 ) {
-                    Icon(AppIcons.ChevronLeft, "前一天", tint = if (previous) Muted else Muted.copy(alpha = .3f))
+                    Icon(AppIcons.ChevronLeft, tr("前一天"), tint = if (previous) Muted else Muted.copy(alpha = .3f))
                 }
                 Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally) {
                     val label = when (shown) {
@@ -280,7 +281,7 @@ private fun WatchHeatmap(
                     onClick = { onPick(shown.plusDays(1)) }, enabled = next,
                     modifier = controls.testTag("my_watch_heatmap_next"),
                 ) {
-                    Icon(AppIcons.ChevronRight, "后一天", tint = if (next) Muted else Muted.copy(alpha = .3f))
+                    Icon(AppIcons.ChevronRight, tr("后一天"), tint = if (next) Muted else Muted.copy(alpha = .3f))
                 }
             }
         }
@@ -336,8 +337,8 @@ private fun HeatmapGrid(
                     Box(cell.then(modifier).clickable(role = Role.Button) { onPick(date) }
                         .semantics {
                             selected = date == shown
-                            contentDescription = date.monthDay() + "，" +
-                                if (millis > 0L) "观看${formatWatchDuration(millis)}" else "未观看"
+                            contentDescription = tr(date.monthDay() + "，" +
+                                if (millis > 0L) "观看${formatWatchDuration(millis)}" else "未观看")
                         }
                         .then(mark).padding(if (date == shown) 2.5.dp else 1.5.dp)
                         .background(colors[watchHeatLevel(millis)], RoundedCornerShape(3.dp)))

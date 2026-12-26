@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 package com.hongguo.tv
 
+import com.hongguo.i18n.tr
 import android.content.Intent
 import android.content.pm.ActivityInfo
 import android.os.Bundle
@@ -26,7 +27,7 @@ import androidx.compose.foundation.focusGroup
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.ui.Alignment
@@ -128,7 +129,7 @@ private fun TelevisionApp(activity: ComponentActivity, model: HongguoViewModel) 
     AccountForegroundEffect(account, accountState.sessionStatus)
     LaunchedEffect(account, activity) {
         activity.repeatOnLifecycle(Lifecycle.State.STARTED) {
-            account.localMessages.collect { Toast.makeText(activity, it, Toast.LENGTH_SHORT).show() }
+            account.localMessages.collect { Toast.makeText(activity, tr(it), Toast.LENGTH_SHORT).show() }
         }
     }
 
@@ -196,7 +197,7 @@ private fun TelevisionApp(activity: ComponentActivity, model: HongguoViewModel) 
                         activity.finish()
                     } else {
                         lastExitBackAt = now
-                        Toast.makeText(activity, "再按一次返回键退出有个果", Toast.LENGTH_SHORT).show()
+                        Toast.makeText(activity, tr("再按一次返回键退出有个果"), Toast.LENGTH_SHORT).show()
                     }
                 }
             }
@@ -354,7 +355,7 @@ private fun TelevisionApp(activity: ComponentActivity, model: HongguoViewModel) 
                         ) {
                             Icon(
                                 imageVector = if (isCurrent) dest.filledIcon else dest.icon,
-                                contentDescription = dest.label,
+                                contentDescription = tr(dest.label),
                                 modifier = Modifier.size(20.dp),
                                 tint = itemInk,
                             )

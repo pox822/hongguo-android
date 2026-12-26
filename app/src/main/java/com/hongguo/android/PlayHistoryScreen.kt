@@ -1,5 +1,6 @@
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
@@ -7,7 +8,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -70,12 +71,12 @@ private fun LocalPageHeader(title: String, backTag: String, onBack: () -> Unit, 
                             onRefresh: (() -> Unit)? = null) {
     Row(Modifier.fillMaxWidth().padding(start = 8.dp, end = 12.dp, top = 2.dp, bottom = 6.dp), verticalAlignment = Alignment.CenterVertically) {
         IconButton(onClick = onBack, modifier = Modifier.testTag(backTag)) {
-            Icon(AppIcons.ArrowBack, "返回", tint = Ink)
+            Icon(AppIcons.ArrowBack, tr("返回"), tint = Ink)
         }
         Text(title, color = Ink, fontSize = 18.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
         if (onRefresh != null) {
             IconButton(onClick = onRefresh, modifier = Modifier.testTag("refresh_$kind")) {
-                Icon(AppIcons.Refresh, "刷新收藏", tint = Muted)
+                Icon(AppIcons.Refresh, tr("刷新收藏"), tint = Muted)
             }
         }
         if (hasEntries) {

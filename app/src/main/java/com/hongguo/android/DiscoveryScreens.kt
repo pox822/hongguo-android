@@ -1,5 +1,6 @@
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.ui.graphics.graphicsLayer
@@ -40,7 +41,7 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -134,7 +135,7 @@ private fun HomeFeedTabs(state: HongguoUiState, model: HongguoViewModel) {
         }
         IconButton(onClick = model::refreshHome, enabled = !state.home.loading,
             modifier = Modifier.size(36.dp).testTag("home_refresh")) {
-            Icon(AppIcons.Refresh, "刷新${state.homeFeed.channelLabel}", tint = Muted)
+            Icon(AppIcons.Refresh, tr("刷新${state.homeFeed.channelLabel}"), tint = Muted)
         }
     }
 }
@@ -181,7 +182,7 @@ private fun WarmContinueRail(entries: List<LibraryEntry>, onOpen: (LibraryEntry)
             Text("继续观看", fontSize = 17.sp, lineHeight = 24.sp, fontWeight = FontWeight.Bold, color = Ink, modifier = Modifier.weight(1f))
             TextButton(onClick = onHistory, modifier = Modifier.testTag("home_continue_history")) {
                 Text("全部", color = Muted, fontSize = 13.sp)
-                Icon(AppIcons.ChevronRight, "查看观看历史", tint = Muted, modifier = Modifier.size(18.dp))
+                Icon(AppIcons.ChevronRight, tr("查看观看历史"), tint = Muted, modifier = Modifier.size(18.dp))
             }
         }
         LazyRow(horizontalArrangement = Arrangement.spacedBy(10.dp)) {

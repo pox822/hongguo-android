@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import android.app.Notification
 import android.app.NotificationChannel
 import android.app.NotificationManager
@@ -119,8 +120,8 @@ class OfflineDownloadService : Service() {
         )
         val builder = Notification.Builder(this, CHANNEL_ID)
             .setSmallIcon(R.mipmap.ic_launcher)
-            .setContentTitle(state.title)
-            .setContentText(state.subtitle)
+            .setContentTitle(tr(state.title))
+            .setContentText(tr(state.subtitle))
             .setContentIntent(contentPending)
             .setOngoing(true)
             .setOnlyAlertOnce(true)
@@ -137,14 +138,14 @@ class OfflineDownloadService : Service() {
         builder.addAction(
             Notification.Action.Builder(
                 Icon.createWithResource(this, android.R.drawable.ic_media_pause),
-                "全部暂停",
+                tr("全部暂停"),
                 serviceAction(ACTION_PAUSE_ALL, 4902),
             ).build()
         )
         builder.addAction(
             Notification.Action.Builder(
                 Icon.createWithResource(this, android.R.drawable.ic_menu_close_clear_cancel),
-                "全部取消",
+                tr("全部取消"),
                 serviceAction(ACTION_CANCEL_ALL, 4903),
             ).build()
         )
@@ -160,13 +161,12 @@ class OfflineDownloadService : Service() {
 
     private fun ensureChannel() {
         val manager = getSystemService(NotificationManager::class.java) ?: return
-        if (manager.getNotificationChannel(CHANNEL_ID) != null) return
         val channel = NotificationChannel(
             CHANNEL_ID,
-            "离线视频下载",
+            tr("离线视频下载"),
             NotificationManager.IMPORTANCE_LOW,
         ).apply {
-            description = "离线缓存短剧时在通知栏显示实时进度与暂停控制"
+            description = tr("离线缓存短剧时在通知栏显示实时进度与暂停控制")
             setShowBadge(false)
         }
         manager.createNotificationChannel(channel)

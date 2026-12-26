@@ -1,5 +1,6 @@
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Context
@@ -45,7 +46,7 @@ import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
@@ -542,7 +543,7 @@ private fun AccountCinemaTopBar(
                     .background(buttonBg)
                     .border(1.dp, buttonBorder, CircleShape)
                     .clickable(role = Role.Button, onClick = onBack)
-                    .semantics { contentDescription = "返回" }
+                    .semantics { contentDescription = tr("返回") }
                     .testTag("account_back"),
                 contentAlignment = Alignment.Center,
             ) {
@@ -563,7 +564,7 @@ private fun AccountCinemaTopBar(
                         .background(buttonBg)
                         .border(1.dp, buttonBorder, CircleShape)
                         .clickable(enabled = !busy, role = Role.Button, onClick = onRefresh)
-                        .semantics { contentDescription = "刷新账号数据" }
+                        .semantics { contentDescription = tr("刷新账号数据") }
                         .testTag("account_refresh"),
                     contentAlignment = Alignment.Center,
                 ) {
@@ -581,7 +582,7 @@ private fun AccountCinemaTopBar(
                             .background(buttonBg)
                             .border(1.dp, buttonBorder, CircleShape)
                             .clickable(role = Role.Button) { menuOpen = true }
-                            .semantics { contentDescription = "账号操作" }
+                            .semantics { contentDescription = tr("账号操作") }
                             .testTag("account_menu"),
                         contentAlignment = Alignment.Center,
                     ) {

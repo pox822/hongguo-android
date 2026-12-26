@@ -1,0 +1,1544 @@
+收藏仍在列表中	Saved item is still in the list
+《{0}》\n{1}\n\n你可以只在本机为当前账号隐藏此剧，不影响云端收藏。重新收藏即可恢复。	“{0}”\n{1}\n\nYou can hide this series for this account on this device only. Cloud favorites are not affected. Favorite it again to restore it.
+仅从本机移除	Remove from this device only
+取消	Cancel
+核对云端	Check cloud
+预约结果	Reservation result
+知道了	Got it
+取消哪一份预约？	Which reservation do you want to cancel?
+取消预约？	Cancel reservation?
+《{0}》在本机和红果账号中都有预约。取消其中一份后，另一份仍会保留。	“{0}” is reserved both on this device and in your Hongguo account. Cancelling one keeps the other.
+将从本机的「我的预约」中移除《{0}》。	“{0}” will be removed from “My reservations” on this device.
+将在红果账号中取消《{0}》的预约。	The reservation for “{0}” will be cancelled in your Hongguo account.
+取消本机预约	Cancel device reservation
+取消账号预约	Cancel account reservation
+取消预约	Cancel reservation
+保留预约	Keep reservation
+清除本机保存的登录态？	Clear the sign-in saved on this device?
+退出红果账号？	Sign out of Hongguo account?
+将清除本机登录信息，无法读取的账号片单缓存也会一起清除。之后需要重新登录。游客记录保留。	Sign-in data on this device will be cleared, along with any unreadable account list cache. You will need to sign in again. Guest records are kept.
+将退出{0}并停止账号同步，未登录时的记录保留。	You will sign out of {0} and account sync will stop. Records made while signed out are kept.
+清除登录态	Clear sign-in
+退出账号	Sign out
+取消收藏？	Remove favorite?
+将取消收藏《{0}》。	“{0}” will be removed from favorites.
+取消收藏	Remove favorite
+保留	Keep
+手机验证码	SMS code
+扫码登录	QR sign-in
+中国大陆	Mainland China
+中国香港	Hong Kong
+中国澳门	Macao
+中国台湾	Taiwan
+美国 / 加拿大	US / Canada
+日本	Japan
+韩国	South Korea
+新加坡	Singapore
+马来西亚	Malaysia
+印度尼西亚	Indonesia
+缅甸	Myanmar
+菲律宾	Philippines
+越南	Vietnam
+柬埔寨	Cambodia
+阿拉伯联合酋长国	United Arab Emirates
+英国	United Kingdom
+澳大利亚	Australia
+德国	Germany
+请输入有效的中国大陆手机号	Enter a valid mainland China mobile number
+请输入 {0} 位本地手机号，无需重复输入区号	Enter the {0}-digit local number, without the country code
+手机号	Phone number
+选择国家或地区区号	Choose country or region code
+清空手机号	Clear phone number
+正在发送…	Sending…
+{0} 秒后可重新获取	Request again in {0}s
+获取验证码	Get code
+验证码已发送至 {0}	Code sent to {0}
+更换手机号	Change number
+短信验证码	SMS code
+正在验证…	Verifying…
+验证并登录	Verify and sign in
+正在重新发送…	Resending…
+没收到？重新获取	Didn’t get it? Resend
+红果账号登录二维码	Hongguo account sign-in QR code
+用另一台设备上的红果 App 扫码确认	Scan with the Hongguo app on another device to confirm
+用另一台设备上的红果 App 扫码并确认 · {0} 秒	Scan with the Hongguo app on another device and confirm · {0}s
+二维码已过期，请刷新	QR code expired, please refresh
+获取二维码	Get QR code
+刷新二维码	Refresh QR code
+取消登录	Cancel sign-in
+选择国家 / 地区区号	Choose country / region code
+自定义区号	Custom code
+请输入 1—4 位区号，首位不能为 0	Enter a 1–4 digit code, not starting with 0
+使用	Use
+关闭	Close
+官网已登录，账号待连接	Signed in on website, account not yet connected
+暂时无法读取本机账号	Can’t read the account on this device
+本机登录信息尚未清除	Sign-in data on this device not yet cleared
+账号登录已失效	Account sign-in expired
+账号需要重新验证	Account needs to be verified again
+正在确认已保存账号	Confirming saved account
+登录红果账号	Sign in to Hongguo
+红果登录诊断	Hongguo sign-in diagnostics
+红果用户	Hongguo user
+官网会话有效 · 手机云账号待连接	Website session valid · mobile cloud account not connected
+官网登录已加密保存在本机。可直接重试，无需重新获取验证码。连接后即可查看收藏、点赞与预约，也可以开启进度同步。	Your website sign-in is saved encrypted on this device. Retry without requesting a new code. Once connected you can see favorites, likes and reservations, and turn on progress sync.
+正在连接账号…	Connecting account…
+重试连接账号	Retry connecting
+退出已保存的官网登录	Sign out of saved website login
+本机登录资料已保留	Sign-in data kept on this device
+请重试清除本机登录信息	Try clearing the sign-in data again
+已保存的账号等待验证	Saved account awaiting verification
+{0} · 账号 {1}	{0} · Account {1}
+正在确认账号…	Confirming account…
+官网账号「{0}」的本机登录会话	Local sign-in session for website account “{0}”
+本机保存的官网登录会话	Website sign-in session saved on this device
+{0}（账号 {1}）	{0} (account {1})
+请先重新读取本机账号。清除登录信息后，将无法再用这份资料恢复账号。	Reload the local account first. Once sign-in data is cleared, this data can no longer restore the account.
+请检查设备存储空间，再尝试清除已失效的登录信息。	Check device storage, then try clearing the expired sign-in data again.
+账号和片单已保留。联网后会自动验证，也可手动重试。	Account and lists are kept. They are verified automatically when online, or retry manually.
+账号和片单已保留，请稍后重新验证。	Account and lists are kept. Verify again later.
+重新读取本机账号	Reload local account
+重新验证已保存账号	Verify saved account again
+清除本机保存的登录态	Clear saved sign-in
+退出已保存账号	Sign out of saved account
+返回	Back
+我的账号	My account
+刷新账号数据	Refresh account data
+账号操作	Account actions
+账号设置	Account settings
+果	G
+红果号 {0}	Hongguo ID {0}
+同步已开启	Sync on
+同步已关闭	Sync off
+关注	Following
+粉丝	Followers
+获赞	Likes
+观看历史 · 共 {0} 部	Watch history · {0} titles
+观看历史	Watch history
+第 {0} 集 · {1}	Ep {0} · {1}
+全部	All
+观看过的短剧会统一记录在这里	Dramas you watch are recorded here
+还有 {0} 条观看进度待确认 · 前往账号设置查看	{0} watch progress entries pending · check account settings
+复制诊断信息	Copy diagnostics
+诊断信息已复制	Diagnostics copied
+同步已开	Sync on
+已登录	Signed in
+待连接	Not connected
+待读取	Not loaded
+待验证	Unverified
+确认中	Confirming
+需清理	Needs cleanup
+已失效	Expired
+未登录	Signed out
+返回软件设置	Back to app settings
+同步此后观看进度	Sync future watch progress
+已开启：此后实际播放的剧集与进度将自动同步至红果账号	On: episodes and progress you play from now on sync to your Hongguo account
+默认关闭：开启后仅同步此后实际播放的进度，不上传本机旧记录	Off by default: only syncs what you play after turning it on; old local records are not uploaded
+重新读取本机账号后可管理观看进度同步	Reload the local account to manage progress sync
+完成云账号连接后，才可开启观看进度同步	Finish connecting the cloud account to turn on progress sync
+重新验证账号后，可管理观看进度同步	Verify the account again to manage progress sync
+正在确认账号状态…	Checking account status…
+登录红果账号后可开启，开启后不会上传本机旧记录	Available after signing in. Old local records are not uploaded.
+进度上报状态	Progress upload status
+未连接云账号，播放进度仅保存在当前设备	No cloud account connected; progress is saved on this device only
+还有 {0} 条观看进度待确认上报	{0} progress entries pending upload
+最近云端同步：{0}	Last cloud sync: {0}
+等待新的播放记录触发自动上报	Waiting for new playback to upload automatically
+已暂停上报，本机观看记录不受影响	Upload paused; local history is unaffected
+立即上报	Upload now
+仅本机	This device only
+自动上报	Auto upload
+已关闭	Off
+重试读取账号资料	Retry loading profile
+重新验证并刷新账号	Verify and refresh account
+正在恢复已保存的账号…	Restoring saved account…
+正在与红果云端同步数据…	Syncing with Hongguo cloud…
+更新观看历史、收藏、点赞和预约	Updates watch history, favorites, likes and reservations
+联网后将自动验证，也可手动重试	Verifies automatically when online, or retry manually
+使用本机保存的账号重新验证	Verify again with the saved account
+登录红果账号后可手动刷新	Sign in to refresh manually
+恢复中	Restoring
+重试	Retry
+同步中	Syncing
+刷新	Refresh
+账号恢复	Account recovery
+登录与连接方式	Sign-in & connection
+查看账号的收藏、点赞和预约	View account favorites, likes and reservations
+管理本机保存的登录信息	Manage sign-in data on this device
+查看账号恢复进度	View account recovery progress
+支持手机验证码和扫码登录	SMS code and QR sign-in supported
+退出红果账号	Sign out of Hongguo
+清除后无法再用这份资料恢复账号	After clearing, this data can no longer restore the account
+退出后停止账号同步，未登录时的记录会继续保留	Signing out stops sync; signed-out records are kept
+收藏与观看历史会在登录后自动合并展示。开启同步后，只上传此后的观看进度。账号凭据加密保存在本机。	Favorites and history are merged after sign-in. With sync on, only progress from then on is uploaded. Credentials are stored encrypted on this device.
+官网登录已保存	Website sign-in saved
+已保存账号	Saved account
+未登录红果账号	Not signed in to Hongguo
+红果号 {0} · 账号已连接	Hongguo ID {0} · connected
+官网已登录，手机云账号待连接	Signed in on website, mobile cloud account not connected
+本机登录资料已保留，可重新读取	Sign-in data kept; you can reload it
+登录态需要重新验证后继续同步	Verify sign-in again to continue syncing
+正在读取本机加密登录态…	Reading encrypted sign-in data…
+请检查设备存储空间后重试清除	Check device storage and retry clearing
+登录后可同步收藏并开启进度同步	Sign in to sync favorites and turn on progress sync
+管理	Manage
+去登录	Sign in
+收藏	Favorites
+点赞	Likes
+预约	Reservations
+正在连接云账号…	Connecting cloud account…
+正在验证账号…	Verifying account…
+重试连接云账号	Retry cloud account
+剧星榜	Star ranking
+星光榜	Spotlight ranking
+首页	Home
+发现	Discover
+片单	Library
+我的	Me
+暖白精修	Warm white
+温暖留白的经典布局：推荐位、继续观看横滑和三列封面，适合日常找剧。	A classic airy layout: featured picks, continue-watching row and three-column covers. Good for everyday browsing.
+沉浸暗场	Immersive dark
+竖屏沉浸布局：首页上下滑动刷剧，发现看榜单，片单页接着看。	Full-screen vertical layout: swipe through dramas on Home, rankings in Discover, resume from Library.
+内容卡片	Content cards
+切换真人剧、漫剧和推荐频道，用双列卡片浏览剧集。	Switch between live-action, animated and recommended channels, browsing in two-column cards.
+跟随系统	System
+浅色	Light
+深色	Dark
+概览	Overview
+追更	Tracking
+历史	History
+经典	Classic
+液态玻璃	Liquid glass
+悬浮玻璃卡	Floating glass card
+滚动刻度尺	Scrolling ruler
+单手竖滑	One-hand vertical swipe
+有个果	YouGeGuo
+上一集	Previous episode
+暂停	Pause
+播放	Play
+下一集	Next episode
+停止	Stop
+后台听剧播放	Background listening
+开启后台播放后，在锁屏与通知栏控制短剧播放	With background play on, control playback from the lock screen and notifications
+这一页暂时没有剧集	No dramas on this page yet
+可以刷新，或切换上方频道。	Refresh, or switch channels above.
+猜你想看	You may like
+更多剧集	More dramas
+已经到底了	You’ve reached the end
+搜索剧名或关键词	Search title or keyword
+继续看	Resume
+真人剧	Live action
+漫剧	Animated
+为你推荐	For you
+{0} 集	{0} eps
+全 {0} 集	{0} eps total
+正在读取剧集…	Loading dramas…
+没有符合条件的剧集	No matching dramas
+试试减少筛选条件，或切换类型。	Try fewer filters, or another type.
+查看剧集	View dramas
+大家都在看	Trending
+搜索电视失败，请检查局域网连接	TV search failed, check your local network
+无法搜索电视，请检查网络连接及本地网络权限	Can’t search for TVs. Check network and local network permission
+投屏失败，请确认电视支持 DLNA 并与手机在同一局域网	Casting failed. Make sure the TV supports DLNA and is on the same network
+电视已切换到其他内容	The TV switched to other content
+电视不支持跳转，已从头播放	TV can’t seek; playing from the start
+电视未开始播放，请检查电视和视频格式	TV didn’t start playing. Check the TV and video format
+与电视的连接已中断，已保留播放进度	Connection to TV lost; progress saved
+电视已停止播放	The TV stopped playing
+电视未响应播放控制	TV didn’t respond to playback control
+电视未响应定时暂停	TV didn’t respond to the sleep-timer pause
+电视不支持跳转或暂时无法定位	TV doesn’t support seeking or can’t seek right now
+电视投屏	Cast to TV
+选择投屏设备	Choose a cast device
+关闭设备列表	Close device list
+请将手机和电视连接到同一局域网，并在电视上开启 DLNA 投屏。	Connect phone and TV to the same network and enable DLNA on the TV.
+未找到可投屏的设备	No cast devices found
+正在搜索设备…	Searching for devices…
+重新搜索	Search again
+正在连接…	Connecting…
+结束投屏，返回手机	Stop casting, back to phone
+结束投屏	Stop casting
+遥控器	Remote
+离线时仅可投屏已下载的集数	Offline, only downloaded episodes can be cast
+第 {0} 集未下载，请选择已下载的集数	Episode {0} isn’t downloaded; choose a downloaded one
+正在准备投屏	Preparing to cast
+本集已播完	Episode finished
+正在播放	Playing
+已暂停	Paused
+电视播放进度	TV playback progress
+重新播放	Replay
+正在连接	Connecting
+选集	Episodes
+第 {0} 集 · 投屏至 {1}	Ep {0} · casting to {1}
+有更新	Updated
+红果账号	Hongguo account
+账号管理	Manage account
+官网已登录，云片单待连接	Signed in on website, cloud lists not connected
+连接红果账号，查看云片单	Connect a Hongguo account to see cloud lists
+连接账号后可查看收藏、点赞和预约。	Connect an account to see favorites, likes and reservations.
+登录资料仍保存在本机，请重新读取。	Sign-in data is still on this device; reload it.
+已保留账号和上次读取的片单，验证完成后可继续使用。	Account and last loaded lists are kept and usable after verification.
+确认完成后会显示账号的收藏、点赞和预约。	Your favorites, likes and reservations appear once confirmed.
+请检查设备存储空间，在账号管理中重试清除。	Check device storage and retry clearing in account management.
+登录后可查看账号的收藏、点赞和预约。	Sign in to see favorites, likes and reservations.
+打开账号管理	Open account management
+我的记录	My records
+暂时没有读取到点赞作品	No liked titles loaded
+暂时没有读取到预约作品	No reserved titles loaded
+暂时没有读取到收藏作品	No favorite titles loaded
+正在读取账号片单…	Loading account lists…
+关注 {0}	Following {0}
+粉丝 {0}	Followers {0}
+获赞 {0}	Likes {0}
+已上线	Released
+上线时间暂未公布	Release date not announced
+核对状态	Check status
+关闭弹幕	Turn comments off
+开启弹幕	Turn comments on
+弹幕设置	Comment overlay settings
+显示样式	Display style
+屏蔽词	Blocked words
+屏蔽词 {0}	Blocked words {0}
+恢复弹幕默认设置	Reset comment overlay defaults
+显示弹幕	Show on-screen comments
+屏幕占比	Screen area
+字体大小	Font size
+不透明度	Opacity
+移动速度	Speed
+文字效果	Text effect
+弹幕密度	Density
+合并重复弹幕	Merge duplicates
+3 秒内相同的弹幕只显示一次，并标注次数	Identical comments within 3s show once, with a count
+全屏	Full screen
+{0} 屏	{0} screen
+输入关键词（逗号分隔可批量添加）	Enter keywords (comma-separated for several)
+添加屏蔽词	Add blocked word
+添加	Add
+已添加屏蔽词	Blocked words added
+清空	Clear all
+清空弹幕屏蔽词	Clear blocked words
+包含屏蔽词的弹幕会自动隐藏，不区分大小写，最多支持 {0} 条。	Comments containing blocked words are hidden, case-insensitive, up to {0} entries.
+移除屏蔽词 {0}	Remove blocked word {0}
+共	Total
+更新至 {0} 集	Updated to ep {0}
+{0} {1} 集	{0} {1} eps
+取消追更	Stop tracking
+已追更	Tracking
+取消追更《{0}》？	Stop tracking “{0}”?
+收藏和观看历史会保留。	Favorites and history are kept.
+保留追更	Keep tracking
+{0} 完整海报	{0} full poster
+看原图	View original
+正在读取剧集	Loading drama
+短剧详情	Drama details
+看至第 {0} 集	Watched to ep {0}
+连载中	Ongoing
+已完结	Completed
+我的追更	My tracked shows
+正在获取完整选集…	Loading full episode list…
+立即播放 第 {0} 集	Play now: ep {0}
+暂无可播放剧集	No playable episodes
+正在读取选集…	Loading episodes…
+暂时无法播放	Can’t play right now
+正在同步收藏	Syncing favorite
+核对收藏状态	Check favorite status
+加入收藏	Add to favorites
+核对	Check
+已收藏	Favorited
+简介	Synopsis
+收起	Show less
+展开	Show more
+倒序	Newest first
+正序	Oldest first
+缓存中	Caching
+已下{0}	Downloaded {0}
+下载	Download
+新集，已缓存	New episodes, cached
+新集	New episodes
+{0} 原图海报	{0} original poster
+完整海报 · 点击任意位置关闭	Full poster · tap anywhere to close
+关闭原图	Close original
+演员表	Cast
+演员	Actor
+饰 {0}	as {0}
+收起同制作方作品	Hide studio’s other works
+展开同制作方作品	Show studio’s other works
+制作方 · {0}	Studio · {0}
+更多作品	More titles
+正在加载…	Loading…
+加载失败，点此重试	Load failed, tap to retry
+加载更多作品	Load more titles
+暂未找到该制作方的其他作品	No other titles found from this studio
+短剧	Short drama
+AI 剧	AI drama
+搜索	Search
+上新日历	Release calendar
+今日新剧 · 预约排期	New today · reservations
+热门榜单	Charts
+热播 · 漫剧 · 演员榜	Hot · animated · actors
+筛选 · {0}	Filter · {0}
+筛选	Filter
+主题	Theme
+设定	Setting
+背景	Background
+排序	Sort
+受众	Audience
+状态	Status
+上架时间	Release date
+最高热度	Most popular
+最新上架	Newest
+最高收藏	Most favorited
+未命名短剧	Untitled drama
+可以刷新，或切换上方内容类型。	Refresh, or switch content type above.
+搜索剧名，发现好故事	Search titles, find great stories
+刷新{0}	Refresh {0}
+今日推荐	Today’s picks
+继续观看	Continue watching
+查看观看历史	View watch history
+看到第 {0} 集 · {1}	Watched to ep {0} · {1}
+试试减少筛选条件，或切换内容类型。	Try fewer filters, or another content type.
+请先应用新的筛选条件	Apply the new filters first
+自动	Auto
+已将 {0} 集加入离线缓存	{0} episodes added to offline cache
+所选剧集已在缓存队列或已完成	Selected episodes are already queued or done
+无法访问下载目录，请检查权限或选择其他文件夹。	Can’t access the download folder. Check permission or pick another.
+无法保存下载任务，请检查设备存储空间后重试。	Can’t save the download task. Check storage and retry.
+请在系统应用权限中允许存储访问，或前往「下载设置」选择其他文件夹。	Allow storage access in system app permissions, or pick another folder in Download settings.
+离线缓存	Offline cache
+ · 可用 {0}	 · {0} free
+画质	Quality
+共 {0} 集	{0} eps total
+后10集	Next 10
+全选	Select all
+本剧所有剧集均已缓存或在下载队列中。	All episodes are already cached or queued.
+第 {0} 集	Ep {0}
+下载中	Downloading
+排队中	Queued
+重下	Re-download
+查看缓存({0})	View cache ({0})
+缓存管理	Cache manager
+请选择剧集	Select episodes
+开始缓存 ({0} 集)	Cache ({0} eps)
+请在系统的应用权限中允许存储访问，再重试这个下载。更改下载目录只会影响新任务。	Allow storage access in system app permissions, then retry. Changing the folder only affects new tasks.
+下载管理	Downloads
+返回我的	Back to Me
+缓存详情	Cache details
+返回下载管理	Back to downloads
+完成	Done
+下载设置	Download settings
+当前为移动网络，已按设置暂停下载	On mobile data; downloads paused per your settings
+流量继续	Use mobile data
+暂无离线缓存	No offline cache
+在剧集详情页或播放器的「更多设置」中即可离线缓存	Cache from a drama’s detail page or the player’s “More settings”
+部剧	dramas
+缓存任务 ({0})	Cache tasks ({0})
+已缓存剧集	Cached episodes
+{0} 集 · {1}	{0} eps · {1}
+列表视图	List view
+网格视图	Grid view
+集	eps
+删除缓存视频？	Delete cached video?
+移除下载记录？	Remove download record?
+《{0}》第 {1} 集	“{0}” ep {1}
+删除	Delete
+删除整部剧缓存？	Delete the whole drama’s cache?
+将删除《{0}》全部 {1} 条记录与已缓存视频，不可恢复。	Deletes all {1} records and cached videos of “{0}”. This can’t be undone.
+全部删除	Delete all
+批量删除缓存剧集？	Delete cached episodes?
+批量删除所选剧集？	Delete selected dramas?
+将删除所选 {0} 部剧的全部缓存视频与下载记录。	Deletes all cached videos and records of the {0} selected dramas.
+将删除所选 {0} 集缓存视频与下载记录。	Deletes cached videos and records of the {0} selected episodes.
+确认删除	Confirm delete
+正在下载 {0} 集	Downloading {0} eps
+ · 排队 {0}	 · {0} queued
+排队等待 {0} 集	{0} eps waiting in queue
+已暂停 {0} 集	{0} eps paused
+有 {0} 集下载失败	{0} eps failed
+全部暂停	Pause all
+全部继续	Resume all
+重试失败	Retry failed
+已缓存 {0}/{1} 集	{0}/{1} eps cached
+播放第 {0} 集	Play ep {0}
+缓存更多	Cache more
+删除整剧	Delete drama
+暂停本剧	Pause drama
+继续本剧	Resume drama
+重试失败({0})	Retry failed ({0})
+已缓存 {0}	{0} cached
+  ·  手机可用 {0}	  ·  {0} free on phone
+取消全选	Deselect all
+删除所选 ({0} {1})	Delete selected ({0} {1})
+已下载 {0}/{1} 集{2}	{0}/{1} eps downloaded{2}
+播放中	Playing
+删除第 {0} 集	Delete ep {0}
+准备中	Preparing
+下载失败，请重试。	Download failed, please retry.
+继续	Resume
+移除	Remove
+无法写入此目录，请选择其他文件夹。	Can’t write to this folder; choose another.
+仅 Wi-Fi 下载	Wi-Fi only
+使用移动网络时自动暂停任务，避免消耗流量	Pause tasks on mobile data to save traffic
+同时下载任务数	Simultaneous downloads
+1 集	1 episode
+2 集（推荐）	2 episodes (recommended)
+3 集	3 episodes
+默认下载画质	Default quality
+选集缓存时默认选用该画质，也可在选集面板临时调整	Preselected when caching; can be changed in the episode panel
+保存目录	Save location
+新缓存不显示在相册中，卸载应用时会一并删除。原有文件保留在原目录。	New cache is hidden from the gallery and deleted on uninstall. Existing files stay where they are.
+按剧名新建子文件夹，视频可能出现在相册中。	Creates a folder per drama; videos may appear in the gallery.
+手机剩余可用 {0}	{0} free on phone
+当前设备没有可用的文件夹选择器。	No folder picker available on this device.
+正在校验目录…	Checking folder…
+选择文件夹	Choose folder
+公共下载目录	Public download folder
+恢复私有	Use private folder
+封装格式	Container format
+推荐使用 MP4，兼容全部画质与设备播放器	MP4 recommended; works with all qualities and players
+修改目录、画质或格式后，新加入的下载任务会使用新的设置。	New download tasks use the new folder, quality or format.
+选择封装格式	Choose container format
+无法保存文件格式，请重试。	Can’t save file format, please retry.
+推荐 · 原画直出，支持 H.264 与 H.265	Recommended · original stream, H.264 and H.265
+兼容旧设备 · 仅支持 H.264 片源	For older devices · H.264 sources only
+已完成	Completed
+下载失败	Download failed
+已取消	Cancelled
+合集分集编号无效	Invalid collection episode number
+{0}亿	{0}00M
+{0}.{1}亿	{0}{1}0M
+{0}万	{0}0K
+{0}.{1}万	{0}{1}K
+角色	Role
+头像	Avatar
+完结	Completed
+推荐接口暂未返回新作品（最近已去重 {0} 部），可稍后刷新，或切换其他分类继续发现。	No new recommendations yet ({0} recently deduplicated). Refresh later or switch category.
+播放服务暂未返回本集片源，官网备用线路也无法提供完整视频。请稍后重试。	No source for this episode from the player service or website backup. Try later.
+播放服务拒绝请求，请稍后重试。	The player service rejected the request, retry later.
+播放服务连续返回空响应，请稍后重试或选择其他集。	The player service keeps returning empty responses. Retry later or pick another episode.
+网络连接不可用，请检查网络后重试。	No network connection. Check your network and retry.
+连接超时，请稍后重试。	Connection timed out, retry later.
+安全连接失败，请检查网络和设备时间。	Secure connection failed. Check network and device time.
+{0}失败，请检查网络后重试。	{0} failed, check your network and retry.
+已发送	Sent
+发送结果未确认，草稿已保留。请先刷新确认是否已发布，再决定是否重发。	Send not confirmed; draft kept. Refresh to check before resending.
+暂时无法发表评论，请稍后重试。	Can’t post right now, retry later.
+试播	Preview
+本集评论	Episode comments
+刷新评论	Refresh comments
+关闭本集评论	Close episode comments
+暂时无法读取评论，请稍后重试。	Can’t load comments right now, retry later.
+正在读取评论	Loading comments
+本集暂无评论	No comments for this episode yet
+重新加载	Reload
+{0} 赞	{0} likes
+写下本集评论	Comment on this episode
+正在发送	Sending
+发送	Send
+登录后发表评论	Sign in to comment
+已取消倍速锁定	Speed lock cancelled
+已锁定 {0}	Locked {0}
+请等待剧集准备好再投屏	Wait until the episode is ready before casting
+已退出竖屏沉浸	Exited immersive portrait
+清晰度，当前{0}	Quality, current {0}
+清晰度	Quality
+播放速度	Playback speed
+播放速度，当前{0}	Playback speed, current {0}
+倍速 {0}	Speed {0}
+已进入竖屏沉浸，双指捏合退出	Immersive portrait on; pinch to exit
+显示控制栏	Show controls
+隐藏控制栏	Hide controls
+正在读取下载文件	Reading downloaded file
+正在缓冲	Buffering
+返回详情	Back to details
+继续播放	Resume playback
+已锁定 {0}，下滑解除	Locked {0}, swipe down to unlock
+{0} 临时加速中 · 下滑锁定	{0} boost · swipe down to lock
+ · 横滑调进度	 · swipe sideways to seek
+系统未允许小窗播放，可在系统设置中为本应用开启画中画	Picture-in-picture not allowed; enable it for this app in system settings
+评论	Comments
+播放进度	Playback progress
+退出全屏	Exit full screen
+ · 定时 {0}	 · Timer {0}
+第 {0} 集 / 共 {1} 集{2}	Ep {0} of {1}{2}
+关闭评论	Close comments
+{0} · 正在看第 {1} 集	{0} · watching ep {1}
+故事简介	Story
+暂无简介	No synopsis
+查看详情	View details
+ · 已缓存 {0} 集	 · {0} eps cached
+{0} · 当前第 {1} 集{2}	{0} · now ep {1}{2}
+已缓存	Cached
+查看短剧简介	View synopsis
+第 {0} 集 / {1}	Ep {0} / {1}
+小窗播放	Picture-in-picture
+更多设置	More settings
+快进 {0} 秒	Forward {0}s
+快退 {0} 秒	Back {0}s
+显示解锁按钮	Show unlock button
+正在切换剧集	Switching episode
+即将开始播放	Starting soon
+正在加载视频	Loading video
+自动适配	Auto fit
+完整显示	Fit
+等比铺满	Fill
+追更记录保存失败，请重试	Couldn’t save tracking list, retry
+追更记录读取失败，请重试	Couldn’t read tracking list, retry
+部分剧集未能刷新，已保留上次记录	Some shows didn’t refresh; previous data kept
+继续追看	Keep watching
+已追平	Caught up
+还没有追更的剧	No tracked shows yet
+在连载剧的详情页或选集面板点击「追更」。	Tap “Track” on an ongoing drama’s detail page or episode panel.
+刷新追更	Refresh tracking
+取消追更（{0}）	Stop tracking ({0})
+这 {0} 部剧	these {0} dramas
+取消追更{0}？	Stop tracking {0}?
+新增 {0} 集	{0} new eps
+还没看	Not watched
+看完第 {0} 集	Finished ep {0}
+看到第 {0} 集	At ep {0}
+看第 1 集	Watch ep 1
+回看第 {0} 集	Rewatch ep {0}
+看第 {0} 集	Watch ep {0}
+续看第 {0} 集	Resume ep {0}
+推荐	Recommended
+正在查找新{0}…	Finding new {0}…
+加载榜单	Loading chart
+账号恢复时间较长，正在等待验证	Account restore is slow; waiting for verification
+加载推荐	Loading recommendations
+加载首页	Loading home
+暂时没有新剧集，已保留当前内容	No new dramas for now; current content kept
+获取筛选条件	Loading filters
+加载分类	Loading categories
+已开启后台播放（息屏/切后台继续听剧）	Background play on
+已关闭后台播放	Background play off
+{0} · 第 {1} 集	{0} · ep {1}
+剧集已切换，请重新选择电视	Episode changed, choose the TV again
+正在载入播放器	Loading player
+已关闭定时暂停	Sleep timer off
+已设为播完本集后自动暂停	Will pause after this episode
+{0}分钟	{0} min
+播完当前集暂停	Pause after current episode
+自动暂停	Auto pause
+已开启：{0} 分钟后{1}	On: {1} in {0} min
+已设为 {0}后{1}	Set: {1} after {0}
+已设为 {0} {1}	Set: {0} {1}
+定时关闭已生效，已自动暂停	Sleep timer paused playback
+定时已到，将在本集播完后自动暂停	Time’s up; will pause after this episode
+定时关闭已到时，已自动暂停	Sleep timer ended; paused
+加载更多	Load more
+打开第{0}季	Open season {0}
+获取剧集	Loading episode
+正在获取片源	Getting source
+本集未下载。	Episode not downloaded.
+无法读取下载文件，请检查保存位置或重新下载。	Can’t read the downloaded file. Check the save location or re-download.
+准备播放	Preparing playback
+已取消，可重新选择剧集	Cancelled; choose an episode again
+返回后继续播放	Resume on return
+已跳过未下载剧集，播放第 {0} 集	Skipped undownloaded episodes, playing ep {0}
+后续暂无已下载剧集	No later downloaded episodes
+前面暂无已下载剧集	No earlier downloaded episodes
+当前设备无法解码这集视频，可重试或选择其他集。	This device can’t decode this episode. Retry or pick another.
+视频播放失败，可重试或选择其他集。	Video playback failed. Retry or pick another.
+播放失败	Playback failed
+本集已播完，定时关闭已暂停	Episode finished; paused by sleep timer
+已播完所有已下载剧集	All downloaded episodes played
+已跳过未下载剧集，继续播放第 {0} 集	Skipped undownloaded episodes, continuing with ep {0}
+本集已播完，上滑观看下一集	Episode finished; swipe up for next
+已追平，等待更新	Caught up, awaiting updates
+已播完最后一集	Last episode finished
+已播完最后一集，{0}	Last episode finished, {0}
+待上线	Coming soon
+，可在详情页预约	, reserve on the detail page
+已播完最后一集，{0}可在详情页观看	Last episode finished, {0} is on the detail page
+继续观看 · {0}	Continue watching · {0}
+这一组暂时没有剧集	No dramas in this group yet
+正在加载更多…	Loading more…
+已经看到最后一部了	That’s the last one
+未能读取试播分集	Couldn’t load preview episode
+正在读取试播分集…	Loading preview episode…
+ 2× 临时加速中	 2× boost
+第 {0} 集已看完	Ep {0} finished
+试播 · 第 {0} 集	Preview · ep {0}
+精选短剧	Featured dramas
+{0}热播	{0} hot
+立即播放	Play now
+ · 第 {0} 集	 · Ep {0}
+ · 全 {0} 集	 · {0} eps
+正在读取发现…	Loading Discover…
+全部剧集	All dramas
+热播 TOP {0}	Hot TOP {0}
+完整榜单	Full chart
+{0}集	{0} eps
+正在读取可选条件…	Loading options…
+重置	Reset
+查看结果	Show results
+{0} 部有更新	{0} updated
+已全部追平	All caught up
+暂无更新	No updates
+追更动态	Tracking updates
+预约已上线	Reserved, now out
+最近收藏	Recently favorited
+片单还是空的	Your library is empty
+最近看的剧都看完了	You’ve finished your recent dramas
+看过的剧、追更、已上线的预约和收藏会在这里汇总。	Watched, tracked, released reservations and favorites are collected here.
+全部预约	All reservations
+全部{0}	All {0}
+频道排序	Channel order
+编辑	Edit
+已取消追更 {0} 部剧	Stopped tracking {0} dramas
+撤销	Undo
+这个收藏夹的作品尚未同步完整	This folder isn’t fully synced yet
+这个收藏夹是空的	This folder is empty
+这个收藏夹暂无可显示的作品	Nothing to show in this folder yet
+全部收藏 {0}	All favorites {0}
+可见 {0}	Visible {0}
+收藏夹暂时无法同步，仍可查看全部收藏	Folders can’t sync; all favorites are still available
+收藏夹暂时无法同步，已保留上次记录	Folders can’t sync; previous data kept
+这个收藏夹暂时无法完整刷新，仅显示已同步的作品	This folder couldn’t fully refresh; showing synced titles
+仅显示已同步到片单的作品	Showing only titles synced to Library
+请在「全部收藏」中管理收藏	Manage favorites in “All favorites”
+正在同步收藏…	Syncing favorites…
+本次收藏变更尚未确认。	This favorite change isn’t confirmed yet.
+全部看过	All watched
+全部收藏	All favorites
+从本设备移除	Remove from this device
+切换到全部收藏可查看其他作品。	Switch to All favorites to see other titles.
+还没有观看记录	No watch history yet
+还没有收藏的剧集	No favorites yet
+开始播放后，这里会记住集数和进度。	Episode and progress are remembered once you start playing.
+在剧集详情或播放器中点收藏，喜欢的故事就会留在这里。	Favorite a drama from its details or player to keep it here.
+看至 {0}/{1} 集	At ep {0}/{1}
+已看完	Finished
+接着看第 {0} 集	Continue with ep {0}
+第{0}集 · {1}	Ep {0} · {1}
+从本设备移除《{0}》的观看记录	Remove “{0}” from this device’s history
+取消收藏《{0}》	Unfavorite “{0}”
+正在同步《{0}》的收藏状态	Syncing favorite status of “{0}”
+核对《{0}》的收藏状态	Check favorite status of “{0}”
+在剧集详情或播放器中收藏，喜欢的故事就会留在这里。	Favorite from details or player to keep stories here.
+清空观看历史？	Clear watch history?
+清空全部收藏？	Clear all favorites?
+从本设备移除当前列表中的全部观看记录，账号云端记录仍会保留。	Removes all history in this list from this device; cloud records are kept.
+将移除当前列表中的全部收藏。	All favorites in this list will be removed.
+确认清空	Clear
+进入片单时默认打开第一个频道	Library opens on the first channel
+默认打开	Default
+上移	Move up
+下移	Move down
+加载选集	Loading episodes
+本机片单读取失败，原数据已保留，已暂停写入。请稍后重试读取。	Couldn’t read local lists; data kept and writing paused. Retry later.
+本机预约读取失败，请重新刷新	Couldn’t read local reservations, refresh
+本机预约未能保存，请稍后重试	Couldn’t save local reservation, retry later
+本机预约读取失败，请稍后重试	Couldn’t read local reservations, retry later
+账号已变化，请重新确认预约	Account changed; confirm the reservation again
+暂无可预约的作品信息	No reservable title info
+已在本机预约	Reserved on this device
+已在本机预约，可在「我的预约」查看	Reserved on this device; see “My reservations”
+账号已变化，请重新确认取消预约	Account changed; confirm cancellation again
+已取消本机预约	Device reservation cancelled
+部分排期暂时无法更新，已保留本机预约	Some schedules couldn’t update; reservations kept
+新剧已上线，请在系统设置中检查通知权限	A new drama is out; check notification permission in system settings
+官网已登录，手机云账号未接通	Website signed in; mobile cloud account not connected
+观看进度同步已开启	Watch progress sync on
+观看进度同步已关闭	Watch progress sync off
+正在读取并验证本机账号	Reading and verifying account
+本机账号读取失败，点击重试	Couldn’t read account, tap to retry
+已保存账号，等待重新验证	Account saved, awaiting verification
+登录已失效，请重新登录	Sign-in expired, sign in again
+登录后查看账号收藏、历史与预约	Sign in to see favorites, history and reservations
+正在打开剧集…	Opening drama…
+查看	View
+下载中 {0}	Downloading {0}
+已暂停 {0}	Paused {0}
+已下 {0} 集	{0} eps downloaded
+本机红果账号	Local Hongguo account
+恢复账号	Restore account
+我的预约	My reservations
+我的收藏	My favorites
+去首页找部好剧	Find a drama on Home
+第 {0} 集 · 已看 {1}%	Ep {0} · {1}% watched
+看到 {0}	At {0}
+前往首页	Go to Home
+打开剧集详情	Open drama details
+{0} 部	{0} dramas
+下载进度 · 离线视频	Download progress · offline videos
+软件设置	App settings
+外观 · 播放 · 账号 · 存储	Appearance · playback · account · storage
+关于软件	About
+后台下载更新中 {0}%	Downloading update {0}%
+后台下载更新中…	Downloading update…
+v{0} 已下载就绪 · 点此安装	v{0} ready · tap to install
+发现新版本 v{0} · 版本与许可	New version v{0} · version & licenses
+有个果 v{0} · 检查更新	YouGeGuo v{0} · check for updates
+下载 {0}%	Downloading {0}%
+待安装	Ready to install
+新版 {0}	New {0}
+今日 {0}	Today {0}
+今日未看	Nothing today
+观看统计	Watch stats
+本机记录 · 近 16 周	This device · last 16 weeks
+外观设置	Appearance
+主题样式、外观模式、底栏与电视模式	Theme, light/dark, bottom bar and TV mode
+播放设置	Playback
+连播、画中画、画质、倍速、弹幕与手势	Autoplay, PiP, quality, speed, comments and gestures
+登录状态、观看进度同步与云端管理	Sign-in, progress sync and cloud
+存储设置	Storage
+查看缓存占用与清理缓存	Cache usage and cleanup
+计算中…	Calculating…
+仅 Wi-Fi、并发数、默认画质与保存目录	Wi-Fi only, concurrency, quality and folder
+主题样式	Theme style
+外观模式	Appearance mode
+三套主题均有浅色与深色；沉浸暗场的刷剧画面始终保持深色。	All three themes have light and dark; the immersive player stays dark.
+倍速弹窗样式	Speed popup style
+拖动横向滑块调速，点加减按钮可微调 0.01 倍。	Drag the slider; +/- adjusts by 0.01×.
+向左拖动刻度尺加速，向右拖动减速，轻点刻度可直接选速。	Drag the ruler left to speed up, right to slow down, or tap a mark.
+在画面右侧向上滑动加速，向下滑动减速。	Swipe up on the right side to speed up, down to slow down.
+自动连播下一集	Autoplay next episode
+本集结束后自动切集，也可上下滑动切换	Advances when an episode ends; you can also swipe
+视频默认静音	Start videos muted
+每次启动时静音，点视频顶部的喇叭或按音量加键可开启本次声音	Muted on each launch; tap the speaker or volume up for sound
+下一集预加载	Preload next episode
+提前准备少量内容，关闭可节省流量	Preloads a little; turn off to save data
+推荐预加载	Preload recommendations
+提前准备下一部短剧的续播集，没看过则准备第一集	Preloads the next drama’s resume episode, or episode 1
+返回桌面时自动进入画中画	Auto picture-in-picture on leaving
+播放时按主页键或用手势返回桌面，可在小窗中继续观看	Press Home while playing to keep watching in a small window
+后台播放（息屏听剧）	Background play (screen off)
+切出应用或锁屏时继续播放音频，并显示锁屏与通知栏播控	Keeps audio playing when you leave or lock, with controls
+竖屏默认隐藏状态栏	Hide status bar in portrait
+竖屏播放时自动隐藏顶部时间与电量栏；也可随时双指放大/捏合切换沉浸模式	Hides the clock and battery bar in portrait; pinch to toggle immersive mode
+竖屏视频模糊背景	Blurred portrait backdrop
+按原始比例播放时，用模糊画面填充上下留白，关闭后显示纯黑背景	Fills letterbox with blur; off shows black
+首页试看画幅	Home preview framing
+竖屏试看时，画面裁剪不超过 12% 才会铺满。	Portrait previews fill only if cropping is 12% or less.
+保留完整画面，四周可能有黑边。	Full picture; may show black bars.
+等比放大至铺满，可能裁掉部分画面。	Scales to fill; may crop.
+不影响正片播放。	Doesn’t affect full playback.
+默认播放清晰度	Default quality
+默认自动，本集无所选档位时自动匹配最接近画质	Auto by default; picks the closest available
+默认开启官方弹幕	Official comments on by default
+播放页仍可随时微调显示区域、字号与透明度	Area, size and opacity can be adjusted in the player
+横屏手势设置	Landscape gestures
+设为切换剧集后，上滑播放下一集，下滑播放上一集。	When set to switch episodes, swipe up for next, down for previous.
+左侧上下滑动	Left vertical swipe
+中间上下滑动	Middle vertical swipe
+右侧上下滑动	Right vertical swipe
+横向左右滑动	Horizontal swipe
+长按画面可临时加速。长按后下滑锁定倍速，再次长按下滑解除。	Long press for temporary speed-up. Swipe down to lock; long press and swipe down to unlock.
+左侧	Left
+中间	Middle
+右侧	Right
+更新包正在下载中，暂不可清理	Update is downloading; can’t clear yet
+已清理{0}（释放 {1}）	Cleared {0} (freed {1})
+已清理全部缓存（释放 {0}）	All cache cleared (freed {0})
+已清理视频与图片缓存，正在下载的更新包已跳过	Video and image cache cleared; downloading update skipped
+当前缓存占用	Current cache
+均可安全清理	All safe to clear
+空间整洁	All tidy
+视频	Video
+图片	Images
+安装包	Installers
+正在清理缓存…	Clearing cache…
+一键清理全部缓存（{0}）	Clear all cache ({0})
+缓存已清空	Cache is empty
+视频播放缓存	Video playback cache
+剧集分段缓冲与预加载文件	Episode buffer and preload files
+封面图片缓存	Cover image cache
+首页、榜单与收藏剧集封面	Home, chart and favorite covers
+更新安装包	Update installers
+正在下载更新包，暂不可清理	Downloading update; can’t clear yet
+已下载待安装或残留的 APK	Pending or leftover APKs
+清理缓存仅删除临时播放与图片文件，不会移除登录状态、收藏与观看记录。	Only temporary media is deleted; sign-in, favorites and history stay.
+清空观看统计	Clear watch stats
+暂无记录	No records
+清空观看统计？	Clear watch stats?
+将永久删除本机所有观看时长和热力图数据。观看历史和续播进度会保留。	Permanently deletes watch time and heatmap data. History and resume points are kept.
+清理	Clear
+已清	Cleared
+检查更新	Check for updates
+正在后台下载更新 {0}%，完成后自动安装	Downloading update {0}%, installs when done
+正在后台下载更新，完成后自动安装	Downloading update, installs when done
+v{0} 已校验就绪，点此安装	v{0} verified, tap to install
+正在检查新版本…	Checking for updates…
+发现新版 v{0}，点此下载	v{0} found, tap to download
+当前已是最新版本	You’re up to date
+安装	Install
+启动时检查更新	Check for updates on launch
+后台静默检查，下载与安装仍需确认	Silent check; download and install still need confirmation
+参与 Beta 版本更新	Receive Beta updates
+开启后可检查 Beta 版更新，测试版可能不稳定	Beta builds may be unstable
+更新线路	Update source
+开源项目与发布页	Source and releases
+开源许可	Open-source licenses
+{0}主题	{0} theme
+界面模式	Interface mode
+自动识别电视与机顶盒；选择「电视」可立即切换至遥控器大屏界面，在电视版「我的」中可随时切回。	Detects TVs and boxes; choose “TV” for the remote UI. Switch back any time in “Me”.
+底栏样式	Bottom bar style
+液态玻璃：页面在半透明胶囊下滚动，Android 12 及以上有模糊与折射效果	Liquid glass: content scrolls under a translucent capsule; blur and refraction on Android 12+
+账号头像	Account avatar
+新剧上新日历	New release calendar
+今日上新	New today
+近 14 天	Last 14 days
+即将上线	Upcoming
+周日	Sun
+周一	Mon
+周二	Tue
+周三	Wed
+周四	Thu
+周五	Fri
+周六	Sat
+{0}月	Month {0}
+近 7 天上新	New in 7 days
+暂时无法继续加载新剧，请重试	Can’t load more, retry
+加载新剧	Loading new dramas
+{0}上新 · 热剧排期抢先看	{0} releases · see upcoming hits
+刷新新剧	Refresh new releases
+已更新 {0} 部	{0} updated
+近 14 天暂无新剧数据	No new releases in 14 days
+今日暂未发现新上架短剧	No new releases found today
+近 7 天暂无上新	Nothing new in 7 days
+可以切换其他分类，或点击右上角刷新。	Switch category or tap refresh.
+今日首推	Today’s top pick
+近期首推	Recent top pick
+更多新上架剧集	More new releases
+更多近期新剧	More recent dramas
+按上新时间	By release time
+近 14 天热新	Hot in 14 days
+已显示全部新剧	All new releases shown
+立即看	Watch
+共 {0} 部 · 本机 {1} 部	{0} total · {1} on device
+本机预约 {0} 部	{0} device reservations
+刷新中…	Refreshing…
+刷新排期	Refresh schedule
+正在读取预约排期…	Loading reservation schedule…
+暂无预约中的新剧	No reserved dramas
+在官方预约榜或剧集详情的「相关作品」中预约新剧，就能在这里查看上线时间。	Reserve from the official list or “Related works” to see release times here.
+已上线 · 可立即观看	Out now · watch
+已上线 · 点击立即观看	Out now · tap to watch
+去观看	Watch
+待公布上线时间	Date to be announced
+明日	Tomorrow
+今日	Today
+取消官网登录	Cancel website sign-in
+红果官网登录	Hongguo website sign-in
+完成登录	Done
+完成官网登录并确认账号	Finish website sign-in and confirm
+在官网完成登录后，点“完成登录”返回确认。页面可双指放大。	After signing in on the site, tap “Done”. Pinch to zoom.
+打开官网登录窗口	Open website sign-in window
+打开官网的手机号或扫码登录窗口	Open website phone or QR sign-in
+请在红果官网内完成登录，可返回重试。	Sign in on the Hongguo site; go back to retry.
+官网安全连接未成功，请稍后重试。	Secure connection to the site failed, retry later.
+官网暂时无法打开，请返回后重试。	Website unavailable; go back and retry.
+请在页面中重新确认本次操作。	Confirm the action again on the page.
+请在当前官网页面完成登录。	Finish signing in on the current page.
+尚未取得官网登录状态，请先在页面中完成登录。	No website session yet; sign in on the page first.
+请在官网弹窗中选择手机号或扫码登录，完成后点“完成登录”。可双指放大。	Choose phone or QR in the popup, then tap “Done”. Pinch to zoom.
+官网尚未打开登录窗口，请稍候后再点一次。	Sign-in window not open yet; tap again shortly.
+已选目录	Chosen folder
+应用专用目录	App private folder
+正在播放的剧集无法删除，请先退出播放。	Can’t delete a playing episode; exit playback first.
+无法删除已保存的下载文件。	Can’t delete the saved file.
+删除失败，请检查目录权限后重试。	Delete failed; check folder permission.
+无法删除下载文件，请稍后重试。	Can’t delete the file, retry later.
+已删除其余所选剧集，正在播放的剧集已跳过。	Others deleted; the playing episode was skipped.
+下载文件已移动、损坏或无法读取，可重试下载。	File moved, damaged or unreadable; re-download.
+无法保存下载状态，请检查可用存储空间后重试。	Can’t save download state; check storage.
+正在转换格式	Converting format
+正在保存	Saving
+下载目录权限已失效，请重新授权后重试。	Folder permission expired; grant again.
+未能清理临时文件，请检查目录权限。	Couldn’t clean temporary files; check permission.
+未能保存下载状态，请检查可用存储空间。	Couldn’t save download state; check storage.
+网络波动，正在重试…	Network unstable, retrying…
+解析片源	Resolving source
+正在解密处理	Decrypting
+读取本地缓存	Reading cache
+准备保存	Preparing to save
+无法读取已保存的下载记录。	Can’t read saved download records.
+第{0}集.{1}	Ep {0}.{1}
+正在准备离线下载	Preparing offline download
+全部取消	Cancel all
+离线视频下载	Offline video downloads
+离线缓存短剧时在通知栏显示实时进度与暂停控制	Shows download progress and pause control in notifications
+正在下载《{0}》第 {1} 集	Downloading “{0}” ep {1}
+正在同时下载 {0} 集	Downloading {0} eps
+待下 {0} 集	{0} eps queued
+准备片源中…	Preparing source…
+刷新收藏	Refresh favorites
+播放倍速	Playback speed
+默认播放倍速	Default speed
+提高 0.01 倍	Increase by 0.01×
+降低 0.01 倍	Decrease by 0.01×
+原始比例	Original ratio
+完整显示，可能留边	Full picture, may letterbox
+保持比例，可能裁切	Keeps ratio, may crop
+拉伸填充	Stretch
+不裁切，画面可能变形	No crop; may distort
+本集无 {0}，已自动切换为 {1}	No {0} for this episode; switched to {1}
+调节亮度	Adjust brightness
+调节音量	Adjust volume
+切换剧集	Switch episode
+调节进度	Seek
+亮度	Brightness
+音量	Volume
+解锁	Unlock
+锁屏	Lock
+当前时间 	Time 
+，电量 	, battery 
+，充电中	, charging
+播放或暂停	Play or pause
+超清画质 · 细节更锐利	Ultra HD · sharper detail
+高清均衡 · 兼顾流量	HD · balanced data use
+标清省流 · 弱网更稳	SD · saves data, steadier
+智能匹配当前网络	Matches your network
+离线播放	Offline playback
+ · 定时	 · Timer
+关闭更多设置	Close more settings
+定时关闭	Sleep timer
+后台已开	Background on
+后台播放	Background play
+退出沉浸	Exit immersive
+竖屏沉浸	Immersive portrait
+清屏播放	Clean screen
+自动连播	Autoplay
+连播已关	Autoplay off
+离线缓存剧集 · 已缓存 {0} 集	Offline cache · {0} eps cached
+离线缓存剧集	Cache episodes offline
+已缓存 {0} 集	{0} eps cached
+选择剧集下载	Choose episodes to download
+画面比例	Aspect ratio
+长按画面临时 {0}	Long press for {0}
+不开启	Off
+持续播放，不自动暂停	Keeps playing, no auto pause
+播完本集关闭	Stop after this episode
+当前集播放结束后自动暂停	Pauses when this episode ends
+适合午休或睡前小听一会	Good for a nap or bedtime
+睡前推荐时长	Suggested for bedtime
+完整连播约 20～30 集	About 20–30 episodes
+{0} 分钟	{0} min
+自定义关闭时间	Custom timer
+已设定：{0}（剩余 {1}）	Set: {0} ({1} left)
+自由选择倒计时长或指定时刻	Pick a countdown or a time
+去设置	Set
+计时结束播完当前集再关闭	Finish the current episode when time’s up
+当前已选「播完本集关闭」，无需叠加	“Stop after this episode” is already selected
+倒计时归零后，等该集播完再自动暂停	After the countdown, pause when the episode ends
+倒计时归零后立即暂停播放	Pause as soon as the countdown ends
+到时或播完本集后自动暂停并保存当前进度；若开启了「后台播放」会同步停止音频。	Pauses and saves progress when done; also stops background audio.
+按倒计时长	Countdown
+按指定时刻	At a time
+{0} 小时 {1} 分钟	{0} h {1} min
+小时	hours
+分钟	minutes
+20分	20 min
+45分	45 min
+1.5小时	1.5 h
+2小时	2 h
+时	h
+分	m
+将在 {0} 暂停（约 {1}后）	Pauses at {0} (in about {1})
+{0} 小时{1}	{0} h{1}
+确认开启（{0}后关闭）	Start (off in {0})
+确认开启（{0} 关闭）	Start (off at {0})
+减少	Decrease
+增加	Increase
+{0}清晰度	{0} quality
+全屏观看	Full screen
+开启声音	Unmute
+静音	Mute
+后台播放已开启	Background play on
+打开短剧详情	Open drama details
+选集 · {0}	Episodes · {0}
+打开选集	Open episodes
+选集，{0}	Episodes, {0}
+榜单	Charts
+红果热播榜单	Hongguo hot chart
+每日实时更新 · 发现当下最火	Updated daily · what’s hot now
+演员榜	Actor chart
+暂无演员榜数据	No actor chart data
+请稍后再来看看。	Check back later.
+搜索{0}的作品	Search works by {0}
+相关作品	Related works
+相关	Related
+{0}年	{0}
+预计{0}{1}月{2}日{3}上线	Expected {0}{1}-{2} {3}
+{0}月{1}日	{0}/{1}
+{0} · 即将上线	{0} · coming soon
+今日上线 · {0}	Out today · {0}
+明日上线 · {0}	Out tomorrow · {0}
+{0}天后 · {1}	In {0} days · {1}
+{0}年{1}	{0} {1}
+上线时间待公布	Release date TBA
+本机	Device
+本机和账号	Device and account
+处理中…	Working…
+本机预约	Device reservation
+在本机预约？	Reserve on this device?
+预约这部作品？	Reserve this title?
+《{0}》{1}将保存在本机的「我的预约」中，不会同步到红果账号。	“{0}”{1} will be saved in “My reservations” on this device, not synced to your Hongguo account.
+将在红果账号中预约《{0}》{1}，上线后可在账号的预约列表查看。	“{0}”{1} will be reserved in your Hongguo account; find it in your account’s list once released.
+预告	Teaser
+预告片	Trailer
+预约剧上线提醒	Release reminders
+本机预约的剧集上线时发送通知	Notifies when a locally reserved drama is released
+请在系统设置中允许有个果发送通知	Allow YouGeGuo notifications in system settings
+上线提醒	Release reminder
+打开应用时检查本机预约，有新剧上线时发送通知。	Checks reservations on app open and notifies on releases.
+请在系统设置中开启「{0}」通知。	Enable “{0}” notifications in system settings.
+系统通知未开启，暂时收不到上线提醒。	Notifications are off; you won’t get reminders.
+通知设置	Notification settings
+你预约的剧已上线	A drama you reserved is out
+《{0}》已上线	“{0}” is out
+点击查看我的预约	Tap to view my reservations
+搜索剧名、演员或关键词	Search title, actor or keyword
+清空搜索词	Clear search
+正在寻找相关短剧…	Looking for related dramas…
+“{0}”的搜索结果	Results for “{0}”
+搜索你想看的短剧	Search for dramas
+没有找到相关剧集	No related dramas found
+输入剧名或关键词，查看完整选集。	Enter a title or keyword to see all episodes.
+试试缩短关键词，或换个剧名再搜索。	Try a shorter keyword or another title.
+热门搜剧榜	Top searches
+滑动看更多	Swipe for more
+更多热搜剧名	More trending titles
+全{0}集	{0} eps
+详情	Details
+最近搜索	Recent searches
+清空搜索历史	Clear search history
+搜索 {0}	Search {0}
+删除搜索记录 {0}	Delete search {0}
+播放第{0}季	Play season {0}
+第{0}季	Season {0}
+已预约	Reserved
+评分	Rating
+{0} 条剧评	{0} reviews
+剧评	Reviews
+{0} 分 · {1}	{0} pts · {1}
+热度	Popularity
+{0} 分	{0} pts
+{0} 条	{0} items
+关闭剧评	Close reviews
+正在读取剧评…	Loading reviews…
+剧评加载失败，请稍后重试	Couldn’t load reviews, retry later
+这部剧还没有剧评	No reviews yet
+点击重试	Tap to retry
+加载失败，点击重试	Load failed, tap to retry
+没有更多剧评了	No more reviews
+播完本集	After this episode
+等本集播完	Waiting for episode end
+未开启	Off
+{0} + 播完本集	{0} + end of episode
+{0}小时{1}分	{0}h {1}m
+{0}小时	{0}h
+次日 {0}	Tomorrow {0}
+「我的 › 软件设置 › 外观设置」	“Me › App settings › Appearance”
+已应用「{0}」，可在{1}中随时切换	Applied “{0}”; switch any time in {1}
+已保留「{0}」，可在{1}中随时切换	Kept “{0}”; switch any time in {1}
+选择你喜欢的界面风格	Choose your look
+三套主题的页面布局各不相同，点选即可预览配色。之后也可以在{0}中随时切换。	The three themes have different layouts; tap to preview. Change any time in {0}.
+使用「{0}」	Use “{0}”
+暂不选择，保持「{0}」	Not now, keep “{0}”
+待定	TBD
+排期	Schedule
+加载预约榜	Loading reservation chart
+官方预约榜	Official reservations
+我的预约 ({0})	My reservations ({0})
+刷新官方预约榜	Refresh official reservations
+暂无待上线作品	No upcoming titles
+可以刷新榜单或稍后查看。	Refresh or check later.
+直连	Direct
+加速1	Mirror 1
+加速2	Mirror 2
+加速3	Mirror 3
+新版本	New version
+当前 v{0} · 有个果 Android	Current v{0} · YouGeGuo Android
+转入后台下载	Download in background
+线路 ▾	Source ▾
+校验	Verify
+通过 ✓	Passed ✓
+当前命中：{0}	Using: {0}
+直连失败时依次尝试加速线路	Tries mirrors if direct fails
+已指定 {0}	Selected {0}
+正在通过{0}检查版本…	Checking version via {0}…
+需授权「安装未知应用」，允许后返回本页即可自动继续安装。	Allow “Install unknown apps”; installation continues when you return.
+当前线路暂时无法完成更新	Can’t update via this source right now
+改用{0}重试	Retry via {0}
+收起详情	Hide details
+下载中 {0}%{1}	Downloading {0}%{1}
+正在下载更新…	Downloading update…
+取消下载	Cancel download
+后台静默下载	Download silently
+当前命中：{0} · 完成后自动校验并安装	Using: {0} · verifies and installs when done
+后台继续检查	Keep checking in background
+去授权并继续安装	Grant and continue
+校验通过 · 立即安装	Verified · install now
+重新下载	Download again
+后台静默重试	Retry in background
+立即下载更新	Download update
+应用更新	App update
+自动切换	Auto switch
+GitHub 直连	GitHub direct
+加速线路 1	Mirror 1
+加速线路 2	Mirror 2
+加速线路 3	Mirror 3
+更新包已校验，点击安装	Update verified, tap to install
+请允许安装更新，返回后继续安装	Allow installing updates, then return to continue
+已选择{0}	{0} selected
+正在检查更新…	Checking for updates…
+正在通过{0}检查更新…	Checking via {0}…
+当前已是最新正式版本，暂时无法检查 Beta 更新	You have the latest stable version; can’t check Beta now
+当前已是最新版本（{0}）	You’re up to date ({0})
+新版本暂不支持当前系统	The new version doesn’t support this system
+发现 Beta 版本 {0}	Beta {0} found
+发现新版本 {0}	Version {0} found
+新版本需要更新的 Android 系统。	The new version needs a newer Android.
+暂时无法检查更新	Can’t check for updates now
+已转为后台静默下载，完成后自动安装	Downloading silently; installs when done
+已开始后台静默下载，完成后自动安装	Silent download started; installs when done
+正在后台下载更新…	Downloading update in background…
+正在通过{0}下载更新…	Downloading via {0}…
+更新包已校验，正在启动安装…	Verified, starting installation…
+更新包已校验，请先允许安装未知应用	Verified; allow unknown app installs first
+更新包下载失败	Update download failed
+后台更新下载失败，点此查看重试	Background update failed, tap to retry
+已取消下载，可稍后重试	Download cancelled; retry later
+无法打开安装权限设置，请在系统设置中允许此应用安装更新。	Can’t open install permission settings; allow it in system settings.
+正在打开系统安装器…	Opening system installer…
+请在系统安装器中确认更新	Confirm in the system installer
+暂时无法安装更新	Can’t install the update now
+尚未允许安装更新，可再次打开设置	Install not allowed yet; open settings again
+当前线路连接超时，可切换加速线路后重试。	Source timed out; switch mirror and retry.
+更新信息校验失败，请切换线路或稍后重试。	Update info check failed; switch source or retry.
+连接超时，请检查网络后重试。	Timed out; check network and retry.
+无法连接更新服务，请检查网络或稍后重试。	Can’t reach the update service; retry later.
+操作未完成，请稍后重试。	Not completed, retry later.
+0分钟	0 min
+不足1分钟	<1 min
+天	days
+周{0}	{0}
+{0}秒	{0}s
+本周	This week
+连续观看	Streak
+{0} 天	{0} days
+近 730 天	Last 730 days
+今日观看	Watched today
+观看热力图	Watch heatmap
+近 16 周	Last 16 weeks
+回到今天	Back to today
+少	Less
+多	More
+前一天	Previous day
+今天	Today
+昨天	Yesterday
+未观看	Not watched
+后一天	Next day
+观看{0}	Watched {0}
+电视 {0}	TV {0}
+评论请求地址无效。	Invalid comment request.
+红果用户 {0}	Hongguo user {0}
+{0} 亿	{0}00M
+{0} 万	{0}0K
+刚刚	Just now
+{0} 分钟前	{0} min ago
+{0} 小时前	{0} h ago
+{0} 天前	{0} d ago
+极小	Tiny
+小	Small
+标准	Standard
+大	Large
+特大	Huge
+很慢	Very slow
+慢	Slow
+快	Fast
+很快	Very fast
+稀疏	Sparse
+白字	White
+黑边	Outline
+阴影	Shadow
+再按一次返回键退出有个果	Press Back again to exit YouGeGuo
+电视版	TV edition
+↑/↓ 切换栏目 · →/OK 进入内容 · 返回 退出	↑/↓ sections · →/OK open · Back exit
+←/→ 横向选片并自动试看 · OK 立即播放 · ↑ 舞台操作 · 返回 侧栏	←/→ pick and preview · OK play · ↑ actions · Back sidebar
+方向键 键盘选字/浏览 · OK 确认 · 最左 ← 或返回 侧栏	Arrows type/browse · OK confirm · ← or Back sidebar
+方向键 浏览 · OK 确认 · 返回 上一级	Arrows browse · OK confirm · Back up
+方向键 浏览 · OK 确认 · 最左 ← 或返回 侧栏	Arrows browse · OK confirm · ← or Back sidebar
+热播榜单	Hot chart
+筛选 ({0})	Filter ({0})
+当前条件：{0}	Current: {0}
+当前分类没有剧集	No dramas in this category
+筛选条件	Filters
+选择条件后点击查看结果	Choose filters, then view results
+正在加载筛选项…	Loading filters…
+暂无榜单内容	No chart content
+正在加载更多剧集…	Loading more dramas…
+按返回键关闭	Press Back to close
+换一批	Shuffle
+正在加载精选剧集…	Loading featured dramas…
+这批推荐已看完	You’ve seen this batch
+精选	Featured
+第 {0} / {1} 部	{0} of {1}
+观看正片	Watch full
+剧集详情	Drama details
+重试试看	Try again
+已偏好	Preferred
+多看这类	More like this
+不感兴趣	Not interested
+精选选片轨	Featured picks
+按确认键续播上次进度	Press OK to resume
+左右选片自动试看 · OK 立即播放	←/→ preview · OK play
+试看暂不可用	Preview unavailable
+第 1 集试看 · {0}	Ep 1 preview · {0}
+准备试看…	Preparing preview…
+账号已保存，联网后自动验证	Account saved; verifies when online
+正在恢复已保存的账号	Restoring saved account
+官网已登录，云账号待连接	Website signed in; cloud account not connected
+尚未登录红果账号	Not signed in to Hongguo
+恢复本机账号	Restore local account
+管理登录信息	Manage sign-in
+重新登录	Sign in again
+查看账号状态	Account status
+验证账号	Verify account
+连接云账号	Connect cloud account
+扫码登录红果账号	QR sign-in to Hongguo
+我的与设置	Me & settings
+当前版本 v{0}	Current version v{0}
+登录资料仍保存在本机，可重新读取。	Sign-in data is still on this device; reload it.
+云端片单与观看进度同步已开启	Cloud lists and progress sync on
+云端片单已连接 · 进度同步已关闭	Cloud lists connected · progress sync off
+手机红果 App 扫码登录，跨端同步片单与预约。	Scan with the Hongguo phone app to sync lists and reservations.
+账号预约	Account reservations
+{0} 部剧集 ›	{0} dramas ›
+{0} 条记录 ›	{0} records ›
+追剧时长热力图 ›	Watch-time heatmap ›
+新剧上线排期 ›	New release schedule ›
+单集播完自动无缝切换至下一集	Seamlessly plays the next episode
+已开启	On
+提前缓冲下一集，缩短切集等待	Buffers the next episode to shorten waits
+默认清晰度	Default quality
+进入播放时优先选择的视频画质	Preferred video quality on playback
+点击打开倍速面板调节 0.5× – 3.0×	Open the speed panel, 0.5× – 3.0×
+竖屏播放背景氛围	Portrait backdrop
+9:16 短剧在大屏两侧启用暗化封面柔光或纯黑留白	Dimmed cover glow or pure black beside 9:16 video
+氛围柔光	Soft glow
+纯黑留白	Pure black
+需登录	Sign-in required
+同步此后的观看进度	Sync future watch progress
+仅上报此后实际播放的新进度	Only uploads new progress from now on
+登录红果账号后可开启跨端同步	Sign in to enable cross-device sync
+启动时自动检查更新	Check updates on launch
+打开电视版时静默检测新版本	Silently checks when TV edition opens
+下载中 {0}%	Downloading {0}%
+下载中…	Downloading…
+安装 v{0}	Install v{0}
+新版 v{0}	New v{0}
+检查应用更新	Check for app update
+发现新版本 v{0}，按确认键查看详情	Version v{0} found; press OK for details
+当前 v{0}	Current v{0}
+界面形态切换	Interface mode
+如在触屏平板或手机使用，可切换回手机界面	On touch tablets or phones, switch back to the phone UI
+切换为手机界面	Switch to phone UI
+已停止账号同步，请重新登录。	Account sync stopped, sign in again.
+重新扫码登录	Scan again
+其他登录方式	Other sign-in methods
+二维码暂不可用	QR code unavailable
+用手机上的红果 App 扫码并确认	Scan and confirm with the Hongguo phone app
+二维码将在 {0} 秒后过期	QR code expires in {0}s
+二维码已过期，请点击下方刷新	QR code expired, refresh below
+正在获取登录二维码…	Getting QR code…
+请重新获取，或使用其他登录方式。	Get a new one or use another method.
+当前已关闭。开启后仅上报此后实际播放的进度，不会上传本机旧记录。	Currently off. When on, only new progress is uploaded.
+当前已开启，还有 {0} 条进度待上报。关闭后将移除未发送的进度。	On, {0} entries pending. Turning off removes unsent progress.
+当前已开启。关闭后将停止上报，已保存的观看记录会保留。	On. Turning off stops uploads; history is kept.
+关闭同步	Turn sync off
+开启同步	Turn sync on
+开	On
+关	Off
+切换	Switch
+观看历史 ({0})	Watch history ({0})
+我的收藏 ({0})	My favorites ({0})
+完成管理	Done
+收藏的剧集会出现在这里。	Favorited dramas appear here.
+清空{0}？	Clear {0}?
+将移除当前列表中的 {0} 条记录。	Removes {0} records from this list.
+手机	Phone
+电视	TV
+左侧遥控器键盘输拼音选字，右侧实时浏览结果	Type pinyin on the left, browse results on the right
+收起系统键盘	Hide system keyboard
+系统键盘	System keyboard
+输入拼音或剧名首字母…	Type pinyin or title initials…
+拼音选字 · {0}（按 ↓ 选字）	Pinyin · {0} (press ↓ to pick)
+拼音选字：输入如 HONG 选「红」，V 代替 ü	Pinyin: type HONG to pick 红; V stands for ü
+搜索建议	Suggestions
+点击「搜索」查看结果	Press “Search” for results
+搜过的剧名会保存在这里，下次一键直达。	Past searches are saved here.
+搜索结果 ({0})	Results ({0})
+搜索结果	Results
+你可能喜欢	You may like
+输入剧名或关键词	Enter title or keyword
+遥控器键盘	Remote keyboard
+返回键收起	Back to close
+拼音选字  ·  {0}	Pinyin  ·  {0}
+拼音选字	Pinyin input
+输入单字拼音，按右键选字，按确认键输入。用 V 代替 ü。\n\n例如，输入 HONG 选「红」，再输入 GUO 选「果」。	Type one character’s pinyin, press right to pick, OK to enter. Use V for ü.\n\nE.g. HONG for 红, then GUO for 果.
+发现新版本 v{0}	New version v{0}
+线路：{0}	Source: {0}
+正在下载更新 {0}%{1}	Downloading update {0}%{1}
+需要授权「安装未知应用」，允许后返回本页即可继续安装；部分电视系统需在系统设置中手动开启。	Allow “Install unknown apps” and return; some TVs need it enabled in system settings.
+改用{0}	Use {0}
+稍后再说	Later
+热度 {0}	Popularity {0}
+{0} 收藏	{0} favorites
+正在获取剧集信息…	Loading drama info…
+继续播放 第 {0} 集	Resume ep {0}
+全部选集	All episodes
+暂时没有可播放的集数	No playable episodes yet
+{0} 饰 {1}	{0} as {1}
+快捷选集	Quick episodes
+方向键 浏览/选集 · OK 播放 · 返回 上一页	Arrows browse · OK play · Back
+左右键 0.01× 精细微调，或下方一键选预设	Left/right: 0.01× steps, or pick a preset
+{0}　左右键微调 0.01×	{0}  left/right adjusts 0.01×
+全 {0} 集 · 当前第 {1} 集	{0} eps · now ep {1}
+上一组	Previous group
+下一组	Next group
+按确认键立即开启或关闭画面弹幕	Press OK to toggle comments
+透明度	Opacity
+左右键或确认键切换档位	Left/right or OK to change
+显示区域	Display area
+控制弹幕占屏幕顶部高度	Height of screen used by comments
+弹幕字号	Comment size
+适配客厅观看距离	Suits living-room distance
+滚动速度	Scroll speed
+调节弹幕横向飘屏速度	Comment scroll speed
+稀疏模式扩大行距与前后间距	Sparse mode adds spacing
+切换描边或阴影提升清晰度	Outline or shadow for clarity
+恢复默认弹幕样式	Restore default style
+▶ 重新播放	▶ Replay
+⏸ 已暂停	⏸ Paused
+▶ 继续播放	▶ Resume
+快进 +{0} 秒	Forward +{0}s
+⏭ 切换第 {0} 集	⏭ Ep {0}
+已是最后一集	Last episode
+⏮ 切换第 {0} 集	⏮ Ep {0}
+已是第 1 集	First episode
+{0} 秒后自动连播 第 {1} 集	Ep {1} in {0}s
+第 {0} 集 / 全 {1} 集 · {2} · {3}	Ep {0} of {1} · {2} · {3}
+取消加载	Cancel loading
+重播	Replay
+倍速	Speed
+弹幕	Comments
+画质选择	Quality
+切换后保持当前播放进度	Keeps your position
+当前	Current
+方向键即时调整，无需退出播放	Arrows adjust instantly, without leaving playback
+←/→ 拖动	←/→ seek
+{0}，已保留原有登录资料，请稍后重试	{0}; your sign-in data is kept, retry later
+二维码已过期，请手动重新获取	QR code expired, get a new one
+扫码登录未完成，请重新获取二维码后再试	QR sign-in not completed; get a new code and retry
+请输入有效手机号	Enter a valid phone number
+验证码发送未获确认，请稍后重新获取	Code sending not confirmed; request again later
+本次验证未完成，请稍后重新获取验证码	Verification not completed; request a new code later
+未取得完整的登录态，请重新登录	Incomplete sign-in, sign in again
+账号验证请求未完成，请检查网络后重试	Account verification didn’t finish; check network and retry
+账号资料读取未完成，请稍后重试	Couldn’t finish loading profile, retry later
+本机账号资料不完整，请重试读取	Local account data incomplete, reload
+账号验证未完成	Account verification not completed
+。已保留登录资料，联网后将自动重试	. Sign-in data kept; retries when online
+。已保留本机登录态与片单，可点击重新验证	. Local session and lists kept; tap to verify again
+历史读取失败，已保留上次记录	History failed to load; previous data kept
+收藏读取失败，已保留上次记录	Favorites failed to load; previous data kept
+点赞读取失败，已保留上次记录	Likes failed to load; previous data kept
+预约读取失败，已保留上次记录	Reservations failed to load; previous data kept
+已开启：只上报此后实际播放的进度，本机游客记录不会上传	On: only new playback progress is uploaded, never local guest records
+已关闭播放进度上报，未发送的进度已移除	Progress upload off; unsent progress removed
+正在验证账号，请在验证完成后重试。	Verifying account; retry when finished.
+已从本机移除《{0}》	“{0}” removed from this device
+本机保存失败，请检查存储空间后重试。	Local save failed; check storage and retry.
+账号已变化，请重新确认收藏操作	Account changed; confirm the favorite again
+此收藏操作结果待核对，请先读取云端状态	Favorite result unconfirmed; check cloud status first
+已取消收藏	Removed from favorites
+云端未确认本次收藏变化，请点击「核对」刷新状态。不会自动重试。	Cloud hasn’t confirmed the change. Tap “Check” to refresh; no auto retry.
+已提交取消请求，云端仍显示已收藏。	Removal requested; cloud still shows it favorited.
+红果风控	Hongguo risk control
+红果	Hongguo
+{0}拒绝了本次{1}请求	{0} rejected this {1} request
+（错误码 {0}）	 (error {0})
+，账号收藏未变。	; account favorites unchanged.
+无法读取云端收藏，本次未提交修改。	Can’t read cloud favorites; nothing changed.
+暂时无法确认云端是否已取消收藏。	Can’t confirm yet whether the cloud removed it.
+收藏请求结果不确定，请点击「核对」确认云端状态；不会自动重试	Favorite result uncertain; tap “Check”. No auto retry
+账号已变化，请重新确认{0}	Account changed; confirm {0} again
+云端已没有此预约	This reservation is no longer in the cloud
+已在云端预约	Reserved in the cloud
+红果返回多项匹配的预约，请刷新后重试	Multiple matching reservations; refresh and retry
+这项预约的编号已变化，请刷新后重新确认	Reservation ID changed; refresh and confirm
+红果未返回这项预约的编号，请刷新后重试	Hongguo returned no ID for this reservation; refresh and retry
+已确认云端{0}成功	Cloud {0} confirmed
+云端未确认本次{0}，请稍后刷新核对；不会自动重试	Cloud didn’t confirm this {0}; refresh later. No auto retry
+；{0}结果不确定，请在官方 App 核对	; {0} result uncertain, check in the official app
+；本次{0}未完成，请重新登录后核对	; {0} not completed, sign in again and check
+已核对，云端仍收藏着这部剧。	Checked: still favorited in the cloud.
+已核对，云端已取消收藏	Checked: removed from cloud favorites
+已核对，云端当前已收藏	Checked: favorited in the cloud
+已核对，云端当前未收藏，可重新点击收藏	Checked: not favorited in the cloud; you can favorite again
+暂时无法核对云端收藏，请稍后再试。	Can’t check cloud favorites, try later.
+播放进度未能上报，已保留待同步记录	Progress upload failed; kept for later sync
+已退出账号，本机游客记录和账号片单保留	Signed out; guest records and account lists kept
+已退出账号，已清除加密登录文件及账号缓存。本机游客记录保留	Signed out; encrypted sign-in file and account cache cleared. Guest records kept
+已停止账号会话，但本机清除保存失败：原登录文件仍可能存在。请检查存储权限或空间后再次清除，重新启动可能恢复旧登录态	Session stopped, but clearing failed: the sign-in file may remain. Check storage and clear again, or a restart may restore it
+红果登录态已失效，已停止同步，请重新登录	Sign-in expired, sync stopped. Sign in again
+红果登录态已失效，已清除加密登录文件及账号缓存；本机游客记录保留，请重新登录	Sign-in expired; sign-in file and cache cleared, guest records kept. Sign in again
+红果登录态已失效，已停止同步，但本机清除保存失败。原登录文件仍可能存在，请检查存储权限或空间后再次清除	Sign-in expired and sync stopped, but clearing failed. Check storage and clear again
+账号资料保存失败，请检查本机空间后重试	Couldn’t save account data; check storage
+读取预约列表被红果拒绝（错误码 {0}），本次{1}未提交；可稍后重试或在官方 App 核对	Hongguo refused reading reservations (error {0}); {1} not submitted. Retry later or check the official app
+预约列表读取失败，本次{0}未提交，请稍后重试	Couldn’t read reservations; {0} not submitted, retry later
+{0}请求已被接受，但回读或保存预约列表失败{1}，{2}结果不确定，请稍后刷新核对；不会自动重试	{0} accepted, but re-reading or saving reservations failed{1}; {2} result uncertain, refresh later. No auto retry
+红果风控拒绝了本次{0}（错误码 {1}），未写入账号；可稍后重试或在官方 App {2}	Hongguo risk control rejected this {0} (error {1}); nothing written. Retry later or {2} in the official app
+红果拒绝了本次{0}（错误码 {1}），未写入账号	Hongguo rejected this {0} (error {1}); nothing written
+红果拒绝了本次{0}，未修改云端预约	Hongguo rejected this {0}; cloud reservation unchanged
+{0}结果不确定，请稍后刷新核对；不会自动重试	{0} result uncertain; refresh later. No auto retry
+暂时无法读取账号文件	Can’t read the account file
+设备密钥暂不可用	Device key unavailable
+账号文件校验未通过	Account file check failed
+无法识别账号文件内容	Unrecognized account file
+账号设备初始化	Account device setup
+官网登录验证	Website sign-in verification
+红果账号资料验证	Hongguo profile verification
+账号资料	Profile
+云端历史列表	Cloud history
+云端剧集资料	Cloud drama info
+账号	Account
+官网登录态未通过验证（错误码 {0}）	Website sign-in not verified (error {0})
+官网登录已确认，但红果未返回账号资料，请稍后重试	Website sign-in confirmed, but no profile returned; retry later
+红果 App 登录态未返回账号资料，请重新验证	Hongguo app session returned no profile; verify again
+官网会话已确认，红果 App 尚未确认账号授权，请稍后重试连接	Website session confirmed; app authorization pending, retry later
+该账号还没有红果账号资料，请先用官方红果 App 登录一次后再试	No Hongguo profile yet; sign in once with the official app
+红果 App 登录态未返回有效账号身份，请确认登录态及对应设备资料	App session returned no valid identity; check session and device data
+剧集 {0}	Drama {0}
+红果免费短剧	Hongguo free dramas
+猜你喜欢	You may like
+{0}{1}暂不可用（错误码 {2}），请稍后刷新	{0}{1} unavailable (error {2}), refresh later
+你的手机	Your phone
+红果要求完成滑块验证，本次登录未完成	Hongguo requires a slider check; sign-in not completed
+红果要求额外验证，本次登录未完成	Hongguo requires extra verification; sign-in not completed
+验证码有误，请检查后重新输入	Wrong code, check and re-enter
+验证码已失效，请重新获取后再试	Code expired, request a new one
+请求过于频繁，请稍后再试	Too many requests, try later
+错误次数过多或验证码已过期，请重新获取验证码	Too many errors or code expired; request a new one
+获取验证码失败	Couldn’t get code
+手机号登录失败，请稍后重试	Phone sign-in failed, retry later
+{0}（错误码 {1}）	{0} (error {1})
+缺少有效登录态，请重新登录	No valid session, sign in again
+登录会话已失效，请重新扫码或重新获取验证码	Session expired; scan or request a code again
+登录失败，请稍后重试	Sign-in failed, retry later
+综合	General
+排队 {0}	{0} queued
+可用 {0}	{0} free
+手机可用 {0}	{0} free on phone
+一	Mon
+三	Wed
+五	Fri
+日	Sun
+{0}天	{0} days
+{0}天{1}小时	{0}d {1}h
+{0}天{1}分钟	{0}d {1}m
+{0}小时{1}分钟	{0}h {1}m
+{0}天{1}小时{2}分钟	{0}d {1}h {2}m

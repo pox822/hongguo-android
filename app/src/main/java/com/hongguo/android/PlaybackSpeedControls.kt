@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -21,7 +22,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Slider
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
@@ -131,7 +132,7 @@ internal fun SpeedStep(
     Box(
         modifier.heightIn(min = 44.dp)
             .testTag(if (increase) "${tag}_plus" else "${tag}_minus")
-            .semantics { contentDescription = if (increase) "提高 0.01 倍" else "降低 0.01 倍" }
+            .semantics { contentDescription = tr(if (increase) "提高 0.01 倍" else "降低 0.01 倍") }
             .clickable(enabled, role = Role.Button) { selection.commit(selection.current + step) }
             .padding(horizontal = 5.dp),
         contentAlignment = Alignment.Center,
@@ -153,7 +154,7 @@ internal fun SpeedSlider(
         onValueChange = selection::preview,
         onValueChangeFinished = selection::finish,
         modifier = Modifier.fillMaxWidth().height(44.dp).testTag("${tag}_slider")
-            .semantics { contentDescription = title; stateDescription = selection.label },
+            .semantics { contentDescription = tr(title); stateDescription = tr(selection.label) },
         thumb = {
             Box(Modifier.size(26.dp).background(thumbColor.copy(alpha = .17f), CircleShape),
                 contentAlignment = Alignment.Center) {

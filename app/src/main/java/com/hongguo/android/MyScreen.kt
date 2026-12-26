@@ -1,5 +1,6 @@
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import android.content.Intent
 import android.net.Uri
 import androidx.compose.foundation.Image
@@ -40,7 +41,7 @@ import androidx.compose.material3.LocalTextStyle
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
 import androidx.compose.material3.SwitchDefaults
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.VerticalDivider
 import androidx.compose.runtime.Composable
@@ -394,7 +395,7 @@ private fun ContinueWatchingCard(latest: LibraryEntry?, titleLines: Int, modifie
             .background(CardSurface)
             .border(1.dp, Line, shape)
             .testTag("my_continue_watching")
-            .clickable(role = Role.Button, onClickLabel = if (latest == null) "前往首页" else "打开剧集详情", onClick = onClick),
+            .clickable(role = Role.Button, onClickLabel = tr(if (latest == null) "前往首页" else "打开剧集详情"), onClick = onClick),
     ) {
         if (latest != null) {
             Cover(latest.card.cover, latest.card.title, Modifier.matchParentSize().testTag("my_continue_poster"))
@@ -431,7 +432,7 @@ private fun PosterCaption(
     weight: FontWeight = FontWeight.Normal, maxLines: Int = 1, modifier: Modifier = Modifier,
 ) {
     BasicText(
-        text, modifier,
+        tr(text), modifier,
         style = LocalTextStyle.current.copy(color = color, fontWeight = weight, lineHeight = 1.18.em, letterSpacing = 0.sp),
         autoSize = TextAutoSize.StepBased(minSize, maxSize, 1.sp),
         maxLines = maxLines, overflow = TextOverflow.Ellipsis,
@@ -2059,7 +2060,7 @@ internal fun ThemeOption(
         modifier
             .clip(RoundedCornerShape(16.dp))
             .selectable(selected = selected, role = Role.RadioButton, onClick = onSelect)
-            .semantics { contentDescription = "${style.label}主题" }
+            .semantics { contentDescription = tr("${style.label}主题") }
             .testTag("theme_option_${style.key}")
             .border(2.dp, ring, RoundedCornerShape(16.dp))
             .background(Canvas)
@@ -2341,7 +2342,7 @@ internal fun AccountAvatarImage(url: String?) {
     if (url.isNullOrBlank()) return
     AsyncImage(
         model = ImageRequest.Builder(LocalContext.current).data(url).crossfade(true).build(),
-        contentDescription = "账号头像",
+        contentDescription = tr("账号头像"),
         contentScale = ContentScale.Crop,
         modifier = Modifier.fillMaxSize(),
     )

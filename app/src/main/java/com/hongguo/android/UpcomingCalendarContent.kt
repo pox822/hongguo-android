@@ -1,5 +1,6 @@
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -29,7 +30,7 @@ import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -201,7 +202,7 @@ internal fun UpcomingCalendarContent(
                     enabled = !board.loading,
                     modifier = Modifier.size(36.dp).testTag("calendar_refresh_official_upcoming"),
                 ) {
-                    Icon(AppIcons.Refresh, "刷新官方预约榜", tint = Muted, modifier = Modifier.size(18.dp))
+                    Icon(AppIcons.Refresh, tr("刷新官方预约榜"), tint = Muted, modifier = Modifier.size(18.dp))
                 }
             }
         }

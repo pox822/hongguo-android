@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.snap
 import androidx.compose.animation.core.tween
@@ -33,7 +34,7 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.State
 import androidx.compose.runtime.getValue
@@ -219,7 +220,7 @@ private fun DiscoverSharedHeader(
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(5.dp),
                 ) {
-                    Icon(AppIcons.Search, contentDescription = "搜索", tint = Muted, modifier = Modifier.size(16.dp))
+                    Icon(AppIcons.Search, contentDescription = tr("搜索"), tint = Muted, modifier = Modifier.size(16.dp))
                     Text("搜索", color = Muted, fontSize = 13.sp, fontWeight = FontWeight.Medium, maxLines = 1)
                 }
             }
@@ -564,7 +565,7 @@ internal fun EditorialBackButton(tag: String, onBack: () -> Unit, size: Dp = 36.
             .testTag(tag),
         contentAlignment = Alignment.Center,
     ) {
-        Icon(AppIcons.ArrowBack, contentDescription = "返回", tint = palette.heroInk, modifier = Modifier.size(20.dp))
+        Icon(AppIcons.ArrowBack, contentDescription = tr("返回"), tint = palette.heroInk, modifier = Modifier.size(20.dp))
     }
 }
 

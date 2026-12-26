@@ -1,5 +1,6 @@
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import android.app.Activity
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.animateFloatAsState
@@ -36,7 +37,7 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
@@ -237,7 +238,7 @@ internal fun UpdateDialogs(state: UpdateUiState, model: UpdateViewModel, activit
                         ) {
                             Icon(
                                 AppIcons.Close,
-                                contentDescription = if (state.downloading) "转入后台下载" else "关闭",
+                                contentDescription = tr(if (state.downloading) "转入后台下载" else "关闭"),
                                 modifier = Modifier.size(16.dp),
                                 tint = Muted,
                             )
@@ -614,7 +615,7 @@ internal fun UpdateDialogs(state: UpdateUiState, model: UpdateViewModel, activit
                                             .clickable(onClick = model::cancelDownload),
                                         contentAlignment = Alignment.Center,
                                     ) {
-                                        Icon(AppIcons.Close, contentDescription = "取消下载", modifier = Modifier.size(18.dp), tint = Ink)
+                                        Icon(AppIcons.Close, contentDescription = tr("取消下载"), modifier = Modifier.size(18.dp), tint = Ink)
                                     }
                                 }
                                 UpdatePrimaryPillButton(

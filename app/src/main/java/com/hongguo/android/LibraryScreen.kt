@@ -1,5 +1,6 @@
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -39,7 +40,7 @@ import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.SnackbarResult
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -209,7 +210,7 @@ internal fun CinemaChaseScreen(
                         onClick = { showTabOrderSheet = true },
                         modifier = Modifier.size(44.dp).testTag("library_tab_order"),
                     ) {
-                        Icon(AppIcons.SwapVert, "频道排序", tint = Ink, modifier = Modifier.size(21.dp))
+                        Icon(AppIcons.SwapVert, tr("频道排序"), tint = Ink, modifier = Modifier.size(21.dp))
                     }
                 }
                 if (managing && history && state.history.isNotEmpty()) {
@@ -740,7 +741,7 @@ internal fun LibraryRemoveBadge(
         return
     }
     Box(modifier.size(48.dp).clickable(enabled = !busy, role = Role.Button, onClick = onClick).semantics {
-        contentDescription = if (busy) "正在同步《${card.title}》的收藏状态" else "核对《${card.title}》的收藏状态"
+        contentDescription = tr(if (busy) "正在同步《${card.title}》的收藏状态" else "核对《${card.title}》的收藏状态")
     },
         contentAlignment = Alignment.Center) {
         Surface(shape = RoundedCornerShape(16.dp), color = Color.Black.copy(alpha = .72f)) {

@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -13,7 +14,7 @@ import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
@@ -129,7 +130,7 @@ private fun SeasonButton(
     val click = if (current) Modifier else Modifier.focusProperties { canFocus = action?.enabled != false }
         .reservationFocus(shape)
         .clickable(enabled = action?.enabled != false, role = Role.Button,
-            onClickLabel = action?.label ?: "播放第${number}季", onClick = onClick)
+            onClickLabel = tr(action?.label ?: "播放第${number}季"), onClick = onClick)
     Row(
         Modifier.testTag("season_$number").clip(shape).background(background)
             .semantics(mergeDescendants = true) { selected = current }

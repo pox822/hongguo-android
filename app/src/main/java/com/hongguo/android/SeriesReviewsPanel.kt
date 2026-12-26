@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -28,7 +29,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -68,7 +69,7 @@ internal fun SeriesScoreBadge(score: Double?, modifier: Modifier = Modifier) {
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(3.dp),
     ) {
         val gold = Color(0xFFFFDA81)
-        Icon(AppIcons.StarFilled, contentDescription = "评分", tint = gold, modifier = Modifier.size(10.dp))
+        Icon(AppIcons.StarFilled, contentDescription = tr("评分"), tint = gold, modifier = Modifier.size(10.dp))
         Text(SeriesReviewFormat.score(score), color = gold, fontSize = 11.sp, lineHeight = 13.sp,
             fontWeight = FontWeight.Bold, maxLines = 1)
     }
@@ -323,7 +324,7 @@ private fun SeriesReviewsContent(
                     maxLines = 2, overflow = TextOverflow.Ellipsis, modifier = Modifier.testTag("reviews_subtitle"))
             }
             IconButton(onClick = onDismiss, modifier = Modifier.testTag("reviews_close")) {
-                Icon(AppIcons.Close, contentDescription = "关闭剧评", tint = Muted)
+                Icon(AppIcons.Close, contentDescription = tr("关闭剧评"), tint = Muted)
             }
         }
         if (items.isEmpty()) {

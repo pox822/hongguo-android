@@ -1,5 +1,6 @@
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import androidx.compose.foundation.background
 import androidx.compose.foundation.indication
 import androidx.compose.foundation.interaction.MutableInteractionSource
@@ -10,7 +11,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.material3.ripple
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.Spring
@@ -221,7 +222,7 @@ internal fun AppNavigationRail(selected: AppTab, onSelect: (AppTab) -> Unit, sty
                         onSelect(tab)
                     }).testTag("nav_rail_${tab.name.lowercase(Locale.ROOT)}").padding(vertical = 6.dp),
                     horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
-                    Icon(if (isSelected) item.selectedIcon else item.icon, contentDescription = item.label,
+                    Icon(if (isSelected) item.selectedIcon else item.icon, contentDescription = tr(item.label),
                         tint = color, modifier = Modifier.size(23.dp))
                     Spacer(Modifier.height(4.dp))
                     Text(item.label, color = color, fontSize = 11.sp, maxLines = 1)

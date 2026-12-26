@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import android.graphics.Paint
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.gestures.awaitEachGesture
@@ -62,8 +63,8 @@ internal fun PlaybackSpeedRuler(
         modifier.fillMaxWidth().height(54.dp + labelSize).clipToBounds()
             .testTag("player_speed_slider")
             .semantics {
-                contentDescription = "播放倍速"
-                stateDescription = playbackSpeedLabel(speed)
+                contentDescription = tr("播放倍速")
+                stateDescription = tr(playbackSpeedLabel(speed))
                 progressBarRangeInfo = ProgressBarRangeInfo(speed, PlaybackSpeedRange, lastTick - firstTick - 1)
                 setProgress { target ->
                     val value = normalizedPlaybackSpeed(target.coerceIn(PlaybackSpeedRange))

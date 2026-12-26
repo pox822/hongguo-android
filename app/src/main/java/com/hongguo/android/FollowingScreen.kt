@@ -1,5 +1,6 @@
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -28,7 +29,7 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.pulltorefresh.PullToRefreshBox
 import androidx.compose.runtime.Composable
@@ -121,7 +122,7 @@ internal fun FollowingScreen(
                                     Spacer(Modifier.weight(1f))
                                     IconButton(onClick = onRefresh, enabled = !refreshing,
                                         modifier = Modifier.testTag("following_refresh")) {
-                                        Icon(AppIcons.Refresh, "刷新追更", tint = Muted, modifier = Modifier.size(18.dp))
+                                        Icon(AppIcons.Refresh, tr("刷新追更"), tint = Muted, modifier = Modifier.size(18.dp))
                                     }
                                 }
                             }
@@ -221,7 +222,7 @@ private fun FollowingRow(
         val poster = if (editing) Modifier.size(60.dp, 80.dp) else Modifier.size(76.dp, 101.dp)
         Box(
             modifier = poster.clip(RoundedCornerShape(12.dp))
-                .then(if (editing) Modifier else Modifier.clickable(onClickLabel = "选集", onClick = onEpisodes)),
+                .then(if (editing) Modifier else Modifier.clickable(onClickLabel = tr("选集"), onClick = onEpisodes)),
         ) {
             Cover(card.cover, card.title, Modifier.fillMaxSize())
             if (showBadge) {

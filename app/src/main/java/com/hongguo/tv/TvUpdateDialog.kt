@@ -1,5 +1,6 @@
 package com.hongguo.tv
 
+import com.hongguo.i18n.tr
 import android.app.Activity
 import android.widget.Toast
 import androidx.activity.compose.BackHandler
@@ -11,7 +12,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.LinearProgressIndicator
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -57,7 +58,7 @@ internal fun TvUpdateDialog(state: UpdateUiState, model: UpdateViewModel, activi
     LaunchedEffect(state.notice) {
         val notice = state.notice ?: return@LaunchedEffect
         model.consumeNotice()
-        Toast.makeText(activity, notice, Toast.LENGTH_SHORT).show()
+        Toast.makeText(activity, tr(notice), Toast.LENGTH_SHORT).show()
     }
     if (!state.visible) return
 

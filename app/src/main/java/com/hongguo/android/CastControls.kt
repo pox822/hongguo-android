@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -31,7 +32,7 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -93,7 +94,7 @@ internal val CastIcon by lazy {
 
 @Composable
 internal fun CastButton(onClick: () -> Unit) {
-    IconButton(onClick, Modifier.testTag("player_cast").semantics { contentDescription = "电视投屏" }) {
+    IconButton(onClick, Modifier.testTag("player_cast").semantics { contentDescription = tr("电视投屏") }) {
         // Cast has less inset than PictureInPicture. Both should draw a 20 × 16 dp screen.
         Icon(CastIcon, null, Modifier.size(22.dp), tint = Color.White)
     }
@@ -115,7 +116,7 @@ internal fun CastPicker(
                     Text("选择投屏设备", fontSize = 19.sp, fontWeight = FontWeight.Bold,
                         modifier = Modifier.weight(1f).padding(start = 10.dp).semantics { heading() })
                     IconButton(onDismiss, Modifier.testTag("cast_cancel")) {
-                        Icon(AppIcons.Close, "关闭设备列表", Modifier.size(22.dp))
+                        Icon(AppIcons.Close, tr("关闭设备列表"), Modifier.size(22.dp))
                     }
                 }
                 // Keep results still in the centered dialog while devices arrive and scanning ends.
@@ -195,7 +196,7 @@ internal fun CastRemote(
                         maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.testTag("cast_device_name"))
                 }
                 TextButton(onDisconnect, Modifier.testTag("cast_disconnect")
-                    .semantics { contentDescription = "结束投屏，返回手机" }) {
+                    .semantics { contentDescription = tr("结束投屏，返回手机") }) {
                     Icon(AppIcons.PhoneAndroid, null, Modifier.size(18.dp), tint = Color.White)
                     Text("结束投屏", Modifier.padding(start = 5.dp), color = Color.White)
                 }
@@ -300,7 +301,7 @@ private fun CastPlayback(
                 drag = null
             },
             enabled = seekable,
-            modifier = Modifier.testTag("cast_seek").semantics { contentDescription = "电视播放进度" },
+            modifier = Modifier.testTag("cast_seek").semantics { contentDescription = tr("电视播放进度") },
         )
         Row(Modifier.fillMaxWidth().padding(horizontal = 6.dp), horizontalArrangement = Arrangement.SpaceBetween) {
             Text(libraryPositionLabel(position), fontSize = 13.sp)
@@ -310,7 +311,7 @@ private fun CastPlayback(
         Row(Modifier.widthIn(max = 320.dp).fillMaxWidth().padding(vertical = 16.dp),
             horizontalArrangement = Arrangement.SpaceEvenly, verticalAlignment = Alignment.CenterVertically) {
             IconButton({ previous?.let(onEpisode) }, Modifier.testTag("cast_previous"), enabled && previous != null) {
-                Icon(AppIcons.SkipNext, "上一集", Modifier.size(34.dp).scale(-1f, 1f))
+                Icon(AppIcons.SkipNext, tr("上一集"), Modifier.size(34.dp).scale(-1f, 1f))
             }
             val toggle = when {
                 state.ended -> "重新播放"
@@ -319,7 +320,7 @@ private fun CastPlayback(
             }
             IconButton(onToggle, Modifier.size(64.dp).clip(CircleShape)
                 .background(if (enabled) PlayerOverlayAccent else Color.White.copy(alpha = .1f))
-                .testTag("cast_toggle").semantics { contentDescription = if (state.connecting) "正在连接" else toggle },
+                .testTag("cast_toggle").semantics { contentDescription = tr(if (state.connecting) "正在连接" else toggle) },
                 enabled = enabled) {
                 if (state.connecting) CircularProgressIndicator(Modifier.size(28.dp), color = PlayerOverlayAccent, strokeWidth = 2.dp)
                 else Icon(when {
@@ -329,7 +330,7 @@ private fun CastPlayback(
                 }, null, Modifier.size(38.dp), tint = PlayerPanelColor)
             }
             IconButton({ next?.let(onEpisode) }, Modifier.testTag("cast_next"), enabled && next != null) {
-                Icon(AppIcons.SkipNext, "下一集", Modifier.size(34.dp))
+                Icon(AppIcons.SkipNext, tr("下一集"), Modifier.size(34.dp))
             }
         }
         TextButton(onChoose, Modifier.widthIn(min = 132.dp).clip(CircleShape)

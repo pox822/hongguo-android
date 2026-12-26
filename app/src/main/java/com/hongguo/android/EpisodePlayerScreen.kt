@@ -1,5 +1,6 @@
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import com.hongguo.account.AccountViewModel
 
 import android.content.res.Configuration
@@ -78,7 +79,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
@@ -763,7 +764,7 @@ private fun EpisodePager(state: HongguoUiState, model: HongguoViewModel, detail:
         if (video.requestId != pending.first) {
             pendingQualityNotice = null
             qualityFallbackNotice(pending.second, video.qualityLabel)?.let {
-                Toast.makeText(context, it, Toast.LENGTH_SHORT).show()
+                Toast.makeText(context, tr(it), Toast.LENGTH_SHORT).show()
             }
         }
     }
@@ -801,7 +802,7 @@ private fun EpisodePager(state: HongguoUiState, model: HongguoViewModel, detail:
                     .testTag("player_quality")
                     .onGloballyPositioned { qualityAnchor = it.boundsInRoot() }
                     .clickable { popup = if (showQuality) null else PlayerPopup.QUALITY }
-                    .semantics { contentDescription = "清晰度，当前$currentQuality" }
+                    .semantics { contentDescription = tr("清晰度，当前$currentQuality") }
                     .padding(horizontal = if (compact) 3.dp else 6.dp),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.Center,
@@ -815,8 +816,8 @@ private fun EpisodePager(state: HongguoUiState, model: HongguoViewModel, detail:
             Modifier.height(44.dp).widthIn(min = if (compact) 52.dp else 94.dp)
                 .playerControlBackground(showSpeed)
                 .testTag("player_speed")
-                .clickable(onClickLabel = "播放速度") { popup = if (showSpeed) null else PlayerPopup.SPEED }
-                .semantics { contentDescription = "播放速度，当前$speedLabel" }
+                .clickable(onClickLabel = tr("播放速度")) { popup = if (showSpeed) null else PlayerPopup.SPEED }
+                .semantics { contentDescription = tr("播放速度，当前$speedLabel") }
                 .padding(horizontal = if (compact) 5.dp else 7.dp),
             contentAlignment = Alignment.Center,
         ) {
@@ -1017,7 +1018,7 @@ private fun EpisodePager(state: HongguoUiState, model: HongguoViewModel, detail:
                         }
                         popup == null && activeVideo != null && playback.player != null && (!playback.playWhenReady || playback.ended) -> {
                             IconButton(onClick = togglePlayback, modifier = Modifier.size(84.dp).testTag("player_resume")
-                                .semantics { contentDescription = if (playback.ended) "重新播放" else "继续播放" }) {
+                                .semantics { contentDescription = tr(if (playback.ended) "重新播放" else "继续播放") }) {
                                 RoundedPlayIcon(size = 64.dp)
                             }
                         }
@@ -1095,7 +1096,7 @@ private fun EpisodePager(state: HongguoUiState, model: HongguoViewModel, detail:
                     title = detail.title,
                     onTitle = { showInfo = true },
                     onPictureInPicture = if (pip.supported && activeVideo != null) {
-                        { if (!pip.enter()) Toast.makeText(context, "系统未允许小窗播放，可在系统设置中为本应用开启画中画", Toast.LENGTH_LONG).show() }
+                        { if (!pip.enter()) Toast.makeText(context, tr("系统未允许小窗播放，可在系统设置中为本应用开启画中画"), Toast.LENGTH_LONG).show() }
                     } else null,
                     showSystemStatus = true,
                     onCast = onCast,
@@ -1134,7 +1135,7 @@ private fun EpisodePager(state: HongguoUiState, model: HongguoViewModel, detail:
                     label = formatRailCount(displayFavorites, if (anyFavorite) "已收藏" else "收藏"),
                     icon = if (anyFavorite) AppIcons.StarFilled else AppIcons.Star,
                     highlighted = anyFavorite,
-                    contentDescription = if (anyFavorite) "取消收藏" else "收藏",
+                    contentDescription = tr(if (anyFavorite) "取消收藏" else "收藏"),
                     tag = "player_favorite_options",
                     enabled = !favoriteBusy && active,
                     onClick = { model.toggleFavorite(card) },
@@ -1142,7 +1143,7 @@ private fun EpisodePager(state: HongguoUiState, model: HongguoViewModel, detail:
                 if (!state.offlinePlayback) VideoRailAction(
                     label = formatRailCount(currentEpisodeCommentCount, "评论"),
                     icon = AppIcons.Comment,
-                    contentDescription = "本集评论",
+                    contentDescription = tr("本集评论"),
                     tag = "player_episode_comments",
                     enabled = active && !sheetOpen && !pager.isScrollInProgress && visibleIndex == selected,
                     onClick = { showComments = true },
@@ -1237,19 +1238,19 @@ private fun EpisodePager(state: HongguoUiState, model: HongguoViewModel, detail:
                         onValueChangeFinished = onSeekFinished,
                         enabled = seekEnabled,
                         modifier = Modifier.weight(1f).padding(horizontal = 10.dp).testTag("player_seek").then(seekAnchor)
-                            .semantics { contentDescription = "播放进度" },
+                            .semantics { contentDescription = tr("播放进度") },
                     )
                     Text(durationLabel, modifier = Modifier.widthIn(min = 40.dp), color = Color.White.copy(alpha = .62f),
                         fontSize = 12.sp, textAlign = TextAlign.Center, maxLines = 1)
                 }
                 Row(Modifier.fillMaxWidth().offset(y = (-4).dp), verticalAlignment = Alignment.CenterVertically) {
                     IconButton(onClick = togglePlayback, enabled = activeVideo != null && playback.player != null, modifier = Modifier.testTag("player_play_pause")
-                        .semantics { contentDescription = if (playback.playWhenReady && !playback.ended) "暂停" else "播放" }) {
+                        .semantics { contentDescription = tr(if (playback.playWhenReady && !playback.ended) "暂停" else "播放") }) {
                         Icon(if (playback.playWhenReady && !playback.ended) AppIcons.Pause else AppIcons.PlayFilled, null,
                             tint = Color.White, modifier = Modifier.size(28.dp))
                     }
                     IconButton(onClick = { popup = null; model.playEpisode(selected + 1) }, enabled = selected + 1 < detail.episodes.size,
-                        modifier = Modifier.testTag("player_next").semantics { contentDescription = "下一集" }) {
+                        modifier = Modifier.testTag("player_next").semantics { contentDescription = tr("下一集") }) {
                         Icon(AppIcons.SkipNext, null, tint = Color.White.copy(alpha = if (selected + 1 < detail.episodes.size) 1f else .35f),
                             modifier = Modifier.size(26.dp))
                     }
@@ -1260,7 +1261,7 @@ private fun EpisodePager(state: HongguoUiState, model: HongguoViewModel, detail:
                         landscapeQuickControls(compact)
                     }
                     IconButton(onClick = { activity?.requestPlayerFullScreen(false) },
-                        modifier = Modifier.testTag("player_exit_full_screen").semantics { contentDescription = "退出全屏" }) {
+                        modifier = Modifier.testTag("player_exit_full_screen").semantics { contentDescription = tr("退出全屏") }) {
                         Icon(AppIcons.FullscreenExit, null, tint = Color.White, modifier = Modifier.size(26.dp))
                     }
                 }
@@ -1284,7 +1285,7 @@ private fun EpisodePager(state: HongguoUiState, model: HongguoViewModel, detail:
                     onValueChangeFinished = onSeekFinished,
                     enabled = seekEnabled,
                     modifier = Modifier.padding(horizontal = 10.dp).testTag("player_seek").then(seekAnchor)
-                        .semantics { contentDescription = "播放进度" },
+                        .semantics { contentDescription = tr("播放进度") },
                 )
             }
         }
@@ -1345,7 +1346,7 @@ private fun EpisodePager(state: HongguoUiState, model: HongguoViewModel, detail:
                 onToggleBackgroundPlayback = { model.setBackgroundPlayback(!state.backgroundPlayback) },
                 onToggleAutoPlayNext = { model.setAutoPlayNext(!state.autoPlayNext) },
                 onEnterPiP = {
-                    if (!pip.enter()) Toast.makeText(context, "系统未允许小窗播放，可在系统设置中为本应用开启画中画", Toast.LENGTH_LONG).show()
+                    if (!pip.enter()) Toast.makeText(context, tr("系统未允许小窗播放，可在系统设置中为本应用开启画中画"), Toast.LENGTH_LONG).show()
                 },
                 onCleanScreen = { cleanScreen = true },
                 onSleepTimerOff = { model.setSleepTimerOff() },
@@ -1480,7 +1481,7 @@ private fun EpisodePager(state: HongguoUiState, model: HongguoViewModel, detail:
                     onToggleBackgroundPlayback = { model.setBackgroundPlayback(!state.backgroundPlayback) },
                     onToggleAutoPlayNext = { model.setAutoPlayNext(!state.autoPlayNext) },
                     onEnterPiP = {
-                        if (!pip.enter()) Toast.makeText(context, "系统未允许小窗播放，可在系统设置中为本应用开启画中画", Toast.LENGTH_LONG).show()
+                        if (!pip.enter()) Toast.makeText(context, tr("系统未允许小窗播放，可在系统设置中为本应用开启画中画"), Toast.LENGTH_LONG).show()
                     },
                     onCleanScreen = {
                         if (portraitImmersive) {
@@ -1671,7 +1672,7 @@ private fun EpisodePlayerLayout(
             if (resizingForComments) {
                 Box(Modifier.matchParentSize().testTag("player_comment_video")
                     .clickable(interactionSource = null, indication = null, role = Role.Button, onClick = onDismissComments)
-                    .semantics { contentDescription = "关闭评论" })
+                    .semantics { contentDescription = tr("关闭评论") })
             }
         }
         if (resizingForComments) {
@@ -1805,9 +1806,9 @@ internal fun EpisodeChooser(detail: DramaDetail, selected: Int, modifier: Modifi
                         .semantics {
                             this.selected = playing
                             when {
-                                newEpisode && isCached -> stateDescription = "新集，已缓存"
-                                newEpisode -> stateDescription = "新集"
-                                isCached -> stateDescription = "已缓存"
+                                newEpisode && isCached -> stateDescription = tr("新集，已缓存")
+                                newEpisode -> stateDescription = tr("新集")
+                                isCached -> stateDescription = tr("已缓存")
                             }
                         }
                         .clip(RoundedCornerShape(11.dp)).clickable { onChoose(index) }) {
@@ -1869,7 +1870,7 @@ internal fun PlayerTopBar(
         .windowInsetsPadding(safeInsets).padding(start = 9.dp, end = 14.dp, top = if (title != null) 6.dp else 9.dp, bottom = 24.dp)) {
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
             IconButton(onClick = onBack, modifier = Modifier.testTag("player_back")
-                .semantics { contentDescription = if (title != null) "退出全屏" else "返回详情" }) {
+                .semantics { contentDescription = tr(if (title != null) "退出全屏" else "返回详情") }) {
                 Icon(AppIcons.ChevronLeft, null, tint = Color.White, modifier = Modifier.size(34.dp))
             }
             val labelSize = if (LocalConfiguration.current.screenWidthDp < 360) 14.sp else 16.sp
@@ -1877,7 +1878,7 @@ internal fun PlayerTopBar(
                 if (title != null) {
                     // The episode count keeps its width; a long title gives way with an ellipsis.
                     Row(Modifier.weight(1f, fill = false).heightIn(min = 44.dp).testTag("player_top_title")
-                        .then(if (onTitle != null) Modifier.clickable(onClickLabel = "查看短剧简介", onClick = onTitle) else Modifier),
+                        .then(if (onTitle != null) Modifier.clickable(onClickLabel = tr("查看短剧简介"), onClick = onTitle) else Modifier),
                         verticalAlignment = Alignment.CenterVertically) {
                         Text(title, modifier = Modifier.weight(1f, fill = false), color = Color.White, fontSize = labelSize,
                             fontWeight = FontWeight.Medium, maxLines = 1, overflow = TextOverflow.Ellipsis)
@@ -1896,11 +1897,11 @@ internal fun PlayerTopBar(
             soundButton()
             if (onCast != null) CastButton(onCast)
             if (onPictureInPicture != null) IconButton(onClick = onPictureInPicture,
-                modifier = Modifier.testTag("player_pip").semantics { contentDescription = "小窗播放" }) {
+                modifier = Modifier.testTag("player_pip").semantics { contentDescription = tr("小窗播放") }) {
                 Icon(AppIcons.PictureInPicture, null, tint = Color.White, modifier = Modifier.size(24.dp))
             }
             if (onFavorites != null) IconButton(onClick = onFavorites,
-                modifier = Modifier.testTag("player_favorite_options").semantics { contentDescription = if (favorite) "取消收藏" else "收藏" }) {
+                modifier = Modifier.testTag("player_favorite_options").semantics { contentDescription = tr(if (favorite) "取消收藏" else "收藏") }) {
                 Icon(if (favorite) AppIcons.StarFilled else AppIcons.Star, null,
                     tint = if (favorite) Orange else Color.White, modifier = Modifier.size(24.dp))
             }
@@ -1912,7 +1913,7 @@ internal fun PlayerTopBar(
             }
             if (onMore != null) IconButton(
                 onClick = onMore,
-                modifier = Modifier.testTag("player_more").semantics { contentDescription = "更多设置" },
+                modifier = Modifier.testTag("player_more").semantics { contentDescription = tr("更多设置") },
             ) {
                 Icon(AppIcons.MoreHoriz, null, tint = Color.White, modifier = Modifier.size(24.dp))
             }
@@ -1974,7 +1975,7 @@ private fun LockedPlayerOverlay(timeout: Long, onUnlock: () -> Unit) {
         Box(Modifier.matchParentSize().testTag("player_locked_surface").clickable(
             interactionSource = null,
             indication = null,
-            onClickLabel = "显示解锁按钮",
+            onClickLabel = tr("显示解锁按钮"),
             onClick = { revealCount++ },
         ))
         if (showUnlock) {
@@ -1991,7 +1992,7 @@ private const val FullScreenControlsMillis = 4_000L
 private fun EpisodePlaceholder(index: Int) {
     CircularProgressIndicator(
         modifier = Modifier.size(32.dp).testTag("episode_placeholder_$index")
-            .semantics { contentDescription = "正在切换剧集" },
+            .semantics { contentDescription = tr("正在切换剧集") },
         color = Color.White, strokeWidth = 2.dp,
     )
 }

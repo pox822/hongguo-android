@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -26,7 +27,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -81,7 +82,7 @@ internal fun PortraitPlayerTopBar(
         verticalAlignment = Alignment.CenterVertically,
     ) {
         IconButton(onClick = onBack, modifier = Modifier.testTag("player_back")) {
-            Icon(AppIcons.ChevronLeft, "返回", Modifier.size(32.dp), tint = Color.White)
+            Icon(AppIcons.ChevronLeft, tr("返回"), Modifier.size(32.dp), tint = Color.White)
         }
         Row(Modifier.weight(1f), verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -91,7 +92,7 @@ internal fun PortraitPlayerTopBar(
             if (sleepBadge != null) {
                 Row(
                     Modifier.testTag("player_sleep_timer_badge")
-                        .clickable(role = Role.Button, onClickLabel = "定时关闭", onClick = onSleepBadge)
+                        .clickable(role = Role.Button, onClickLabel = tr("定时关闭"), onClick = onSleepBadge)
                         .padding(vertical = 10.dp).background(Color.Black.copy(alpha = .5f), CircleShape)
                         .padding(horizontal = 8.dp, vertical = 5.dp),
                     verticalAlignment = Alignment.CenterVertically,
@@ -107,10 +108,10 @@ internal fun PortraitPlayerTopBar(
         IconButton(
             onClick = onMore,
             modifier = Modifier.testTag("player_more").semantics {
-                if (backgroundPlayback) stateDescription = "后台播放已开启"
+                if (backgroundPlayback) stateDescription = tr("后台播放已开启")
             },
         ) {
-            Icon(AppIcons.MoreHoriz, "更多设置", Modifier.size(28.dp), tint = Color.White)
+            Icon(AppIcons.MoreHoriz, tr("更多设置"), Modifier.size(28.dp), tint = Color.White)
         }
     }
 }
@@ -140,7 +141,7 @@ internal fun PortraitPlayerBottomBar(
         if (!showSpeed) {
             Row(
                 Modifier.padding(start = 16.dp, end = 72.dp).heightIn(min = 40.dp).testTag("player_drama_title")
-                    .clickable(role = Role.Button, onClickLabel = "打开短剧详情", onClick = onTitle),
+                    .clickable(role = Role.Button, onClickLabel = tr("打开短剧详情"), onClick = onTitle),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
                 Text(detail.title, Modifier.weight(1f, fill = false), style = PlayerTitleStyle,
@@ -167,8 +168,8 @@ internal fun PortraitPlayerBottomBar(
                 }
                 Row(
                     Modifier.fillMaxWidth().testTag("player_episode_picker")
-                        .clickable(role = Role.Button, onClickLabel = "打开选集", onClick = onEpisodes)
-                        .semantics { contentDescription = "选集，$count" }
+                        .clickable(role = Role.Button, onClickLabel = tr("打开选集"), onClick = onEpisodes)
+                        .semantics { contentDescription = tr("选集，$count") }
                         .padding(vertical = 4.dp).clip(RoundedCornerShape(10.dp))
                         .background(Color.White.copy(alpha = .12f))
                         .heightIn(min = 40.dp).padding(horizontal = if (compact) 8.dp else 12.dp),
@@ -187,8 +188,8 @@ internal fun PortraitPlayerBottomBar(
                 val label = if (danmakuEnabled) "关闭弹幕" else "开启弹幕"
                 Box(
                     Modifier.size(48.dp).testTag("player_danmaku")
-                        .clickable(role = Role.Button, onClickLabel = label, onClick = onToggleDanmaku)
-                        .semantics { contentDescription = label },
+                        .clickable(role = Role.Button, onClickLabel = tr(label), onClick = onToggleDanmaku)
+                        .semantics { contentDescription = tr(label) },
                     contentAlignment = Alignment.Center,
                 ) {
                     DanmakuGlyph(danmakuEnabled, if (danmakuEnabled) CoralGlow else Color.White, Modifier.size(24.dp))
@@ -196,8 +197,8 @@ internal fun PortraitPlayerBottomBar(
             }
             Box(
                 Modifier.widthIn(min = 52.dp).heightIn(min = 48.dp).testTag("player_speed")
-                    .clickable(role = Role.Button, onClickLabel = "播放速度", onClick = onSpeed)
-                    .semantics { contentDescription = "播放速度，当前$speedLabel" }
+                    .clickable(role = Role.Button, onClickLabel = tr("播放速度"), onClick = onSpeed)
+                    .semantics { contentDescription = tr("播放速度，当前$speedLabel") }
                     .padding(horizontal = 6.dp),
                 contentAlignment = Alignment.Center,
             ) {

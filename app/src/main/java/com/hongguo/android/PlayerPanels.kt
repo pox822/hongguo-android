@@ -1,5 +1,6 @@
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.EnterExitState
@@ -44,7 +45,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Icon
 import androidx.compose.material3.LocalContentColor
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.Alignment
@@ -185,7 +186,7 @@ internal fun PlaybackQualityOptions(current: String, onSelect: (String) -> Unit)
                 .clip(RoundedCornerShape(12.dp))
                 .background(if (isSelected) PlayerOverlayAccent.copy(alpha = .12f) else Color.Transparent)
                 .testTag("player_quality_${quality.ifEmpty { "auto" }}")
-                .semantics { selected = isSelected; contentDescription = "${label}清晰度" }
+                .semantics { selected = isSelected; contentDescription = tr("${label}清晰度") }
                 .clickable { onSelect(quality) }.padding(horizontal = 11.dp),
                 verticalAlignment = Alignment.CenterVertically) {
                 Text(label.uppercase(), modifier = Modifier.weight(1f),

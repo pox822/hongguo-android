@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -26,7 +27,7 @@ import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Switch
 import androidx.compose.material3.SwitchDefaults
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
@@ -212,10 +213,10 @@ private fun MoreMainView(
                 .size(28.dp)
                 .clip(CircleShape)
                 .background(Color.White.copy(alpha = 0.10f))
-                .clickable(onClickLabel = "关闭更多设置", onClick = onDismiss),
+                .clickable(onClickLabel = tr("关闭更多设置"), onClick = onDismiss),
             contentAlignment = Alignment.Center,
         ) {
-            Icon(AppIcons.Close, contentDescription = "关闭", tint = Color.White.copy(alpha = 0.78f), modifier = Modifier.size(16.dp))
+            Icon(AppIcons.Close, contentDescription = tr("关闭"), tint = Color.White.copy(alpha = 0.78f), modifier = Modifier.size(16.dp))
         }
     }
 
@@ -290,7 +291,7 @@ private fun MoreMainView(
                     label = "电视投屏",
                     active = false,
                     tag = "player_cast",
-                    modifier = Modifier.weight(1f).semantics { contentDescription = "电视投屏" },
+                    modifier = Modifier.weight(1f).semantics { contentDescription = tr("电视投屏") },
                     onClick = onCast,
                 )
                 if (state.offlinePlayback) immersive() else danmaku()
@@ -456,7 +457,7 @@ private fun MoreActionTile(
             .background(bg)
             .border(1.dp, border, RoundedCornerShape(12.dp))
             .testTag(tag)
-            .clickable(enabled = enabled, role = Role.Button, onClickLabel = label, onClick = onClick)
+            .clickable(enabled = enabled, role = Role.Button, onClickLabel = tr(label), onClick = onClick)
             .padding(horizontal = 6.dp),
         contentAlignment = Alignment.Center,
     ) {
@@ -534,7 +535,7 @@ private fun MoreTimerView(
                 .padding(vertical = 4.dp, horizontal = 2.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            Icon(AppIcons.ChevronLeft, contentDescription = "返回", tint = Color.White.copy(alpha = 0.82f), modifier = Modifier.size(20.dp))
+            Icon(AppIcons.ChevronLeft, contentDescription = tr("返回"), tint = Color.White.copy(alpha = 0.82f), modifier = Modifier.size(20.dp))
             Text("返回", color = Color.White.copy(alpha = 0.82f), fontSize = 13.sp)
         }
         Text("定时关闭", color = Color.White, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
@@ -711,7 +712,7 @@ private fun MoreTimerCustomView(
                 .padding(vertical = 4.dp, horizontal = 2.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            Icon(AppIcons.ChevronLeft, contentDescription = "返回", tint = Color.White.copy(alpha = 0.82f), modifier = Modifier.size(20.dp))
+            Icon(AppIcons.ChevronLeft, contentDescription = tr("返回"), tint = Color.White.copy(alpha = 0.82f), modifier = Modifier.size(20.dp))
             Text("返回", color = Color.White.copy(alpha = 0.82f), fontSize = 13.sp)
         }
         Text("自定义关闭时间", color = Color.White, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
@@ -888,14 +889,14 @@ private fun StepperBox(
                 Modifier.size(28.dp).clip(CircleShape).background(Color.White.copy(alpha = 0.12f)).clickable(onClick = onMinus),
                 contentAlignment = Alignment.Center,
             ) {
-                Icon(AppIcons.Remove, contentDescription = "减少", tint = Color.White, modifier = Modifier.size(16.dp))
+                Icon(AppIcons.Remove, contentDescription = tr("减少"), tint = Color.White, modifier = Modifier.size(16.dp))
             }
             Text(value, color = Color.White, fontSize = 20.sp, fontWeight = FontWeight.Bold)
             Box(
                 Modifier.size(28.dp).clip(CircleShape).background(Color.White.copy(alpha = 0.12f)).clickable(onClick = onPlus),
                 contentAlignment = Alignment.Center,
             ) {
-                Icon(AppIcons.Add, contentDescription = "增加", tint = Color.White, modifier = Modifier.size(16.dp))
+                Icon(AppIcons.Add, contentDescription = tr("增加"), tint = Color.White, modifier = Modifier.size(16.dp))
             }
         }
     }
@@ -916,7 +917,7 @@ private fun MoreDanmakuView(
                 .padding(vertical = 4.dp, horizontal = 2.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            Icon(AppIcons.ChevronLeft, contentDescription = "返回", tint = Color.White.copy(alpha = 0.82f), modifier = Modifier.size(20.dp))
+            Icon(AppIcons.ChevronLeft, contentDescription = tr("返回"), tint = Color.White.copy(alpha = 0.82f), modifier = Modifier.size(20.dp))
             Text("返回", color = Color.White.copy(alpha = 0.82f), fontSize = 13.sp)
         }
         Text("弹幕设置", color = Color.White, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)

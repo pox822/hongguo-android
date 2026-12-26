@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import android.Manifest
 import android.app.Notification
 import android.app.NotificationChannel
@@ -16,7 +17,7 @@ import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -50,8 +51,8 @@ private fun Context.reminderAccess(createChannel: Boolean = false): ReminderAcce
     var channel = manager.getNotificationChannel(CHANNEL_ID)
     if (createChannel && channel == null) {
         manager.createNotificationChannel(
-            NotificationChannel(CHANNEL_ID, CHANNEL_NAME, NotificationManager.IMPORTANCE_DEFAULT).apply {
-                description = "本机预约的剧集上线时发送通知"
+            NotificationChannel(CHANNEL_ID, tr(CHANNEL_NAME), NotificationManager.IMPORTANCE_DEFAULT).apply {
+                description = tr("本机预约的剧集上线时发送通知")
             },
         )
         // A recreated channel can retain its prior blocked setting.
@@ -100,7 +101,7 @@ internal fun ReservationReminderControl(model: AccountViewModel) {
                 settings.launch(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, "package:${context.packageName}".toUri()))
             } catch (_: RuntimeException) {
                 finishRequest(false)
-                Toast.makeText(context, "请在系统设置中允许有个果发送通知", Toast.LENGTH_LONG).show()
+                Toast.makeText(context, tr("请在系统设置中允许有个果发送通知"), Toast.LENGTH_LONG).show()
             }
         }
     }
@@ -159,8 +160,8 @@ internal class ReservationReminder(context: Context) {
             val title = card.title.filterNot(Char::isISOControl).trim().take(80)
             val notification = Notification.Builder(app, CHANNEL_ID)
                 .setSmallIcon(R.drawable.ic_launcher_monochrome)
-                .setContentTitle(if (title.isEmpty()) "你预约的剧已上线" else "《$title》已上线")
-                .setContentText("点击查看我的预约")
+                .setContentTitle(tr(if (title.isEmpty()) "你预约的剧已上线" else "《$title》已上线"))
+                .setContentText(tr("点击查看我的预约"))
                 .setContentIntent(PendingIntent.getActivity(app, NOTIFICATION_ID, open, PendingIntent.FLAG_IMMUTABLE))
                 .setCategory(Notification.CATEGORY_REMINDER)
                 .setVisibility(Notification.VISIBILITY_SECRET)

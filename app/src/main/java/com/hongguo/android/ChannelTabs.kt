@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.spring
 import androidx.compose.foundation.background
@@ -16,7 +17,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.wrapContentHeight
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -78,7 +79,7 @@ internal fun <T : Any> ChannelTabs(
                     labelContent(index, label(channel), selected)
                     if (channel == updatedChannel && !selected) {
                         Box(Modifier.align(Alignment.TopEnd).offset(x = 5.dp).size(6.dp)
-                            .background(Orange, CircleShape).semantics { contentDescription = "有更新" })
+                            .background(Orange, CircleShape).semantics { contentDescription = tr("有更新") })
                     }
                 }
             }

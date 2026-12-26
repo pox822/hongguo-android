@@ -1,5 +1,6 @@
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import androidx.compose.foundation.isSystemInDarkTheme
 import android.content.Intent
 import android.content.res.Configuration
@@ -21,7 +22,7 @@ import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.SnackbarResult
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedContentTransitionScope
 import androidx.compose.animation.AnimatedVisibility
@@ -488,7 +489,7 @@ class MainActivity : ComponentActivity() {
                     val failed = updateState.error != null && !updateState.downloading
                     updateModel.consumeNotice()
                     if (state.playerOpen) {
-                        Toast.makeText(this@MainActivity, updateNotice, Toast.LENGTH_SHORT).show()
+                        Toast.makeText(this@MainActivity, tr(updateNotice), Toast.LENGTH_SHORT).show()
                         return@LaunchedEffect
                     }
                     val result = snackbar.showSnackbar(

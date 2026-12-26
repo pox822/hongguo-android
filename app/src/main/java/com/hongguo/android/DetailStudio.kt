@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
@@ -8,7 +9,7 @@ import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
@@ -99,7 +100,7 @@ internal fun DetailStudioSection(tags: List<String>, studio: StudioCatalog?, onO
         Row(
             Modifier.padding(horizontal = 16.dp).fillMaxWidth()
                 .clip(RoundedCornerShape(14.dp)).background(CardSurface)
-                .clickable(role = Role.Button, onClickLabel = if (expanded) "收起同制作方作品" else "展开同制作方作品") {
+                .clickable(role = Role.Button, onClickLabel = tr(if (expanded) "收起同制作方作品" else "展开同制作方作品")) {
                     expanded = !expanded
                 }
                 .testTag("detail_studio").heightIn(min = 48.dp).padding(horizontal = 12.dp, vertical = 8.dp),

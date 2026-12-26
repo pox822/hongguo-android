@@ -1,5 +1,6 @@
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -30,7 +31,7 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -277,7 +278,7 @@ private fun ColumnScope.PhoneLoginForm(state: AccountState, model: AccountViewMo
                     modifier = Modifier
                         .padding(start = 10.dp, end = 4.dp)
                         .clip(RoundedCornerShape(8.dp))
-                        .clickable(enabled = !state.busy, onClickLabel = "选择国家或地区区号") { showRegionPicker = true }
+                        .clickable(enabled = !state.busy, onClickLabel = tr("选择国家或地区区号")) { showRegionPicker = true }
                         .padding(horizontal = 6.dp, vertical = 6.dp)
                         .testTag("account_phone_region"),
                     verticalAlignment = Alignment.CenterVertically,
@@ -298,7 +299,7 @@ private fun ColumnScope.PhoneLoginForm(state: AccountState, model: AccountViewMo
             supportingText = if (phoneError != null) ({ Text(phoneError) }) else null,
             trailingIcon = if (phone.isEmpty() || state.busy) null else ({
                 IconButton(onClick = { phone = "" }, modifier = Modifier.testTag("account_phone_clear")) {
-                    Icon(AppIcons.Close, "清空手机号", Modifier.size(18.dp), tint = Muted)
+                    Icon(AppIcons.Close, tr("清空手机号"), Modifier.size(18.dp), tint = Muted)
                 }
             }),
             enabled = !state.busy,
@@ -428,7 +429,7 @@ private fun QrLoginForm(state: AccountState, model: AccountViewModel) {
                 if (bitmap != null) {
                     Image(
                         bitmap = bitmap,
-                        contentDescription = "红果账号登录二维码",
+                        contentDescription = tr("红果账号登录二维码"),
                         modifier = Modifier
                             .size(200.dp)
                             .alpha(if (state.qrRemainingSeconds > 0) 1f else .3f)

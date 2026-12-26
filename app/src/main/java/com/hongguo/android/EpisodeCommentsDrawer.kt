@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.core.animate
 import androidx.compose.animation.core.tween
@@ -42,7 +43,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
@@ -535,7 +536,7 @@ private fun EpisodeCommentComposer(
                             cursorBrush = SolidColor(DrawerAccent),
                             maxLines = if (compact) 1 else 3,
                             modifier = Modifier.fillMaxWidth().testTag("episodeComments.input")
-                                .semantics { contentDescription = "写下本集评论" }
+                                .semantics { contentDescription = tr("写下本集评论") }
                                 .background(DrawerControl, RoundedCornerShape(12.dp)),
                             decorationBox = { input ->
                                 Box(
@@ -559,7 +560,7 @@ private fun EpisodeCommentComposer(
                         Box(Modifier.size(width = 58.dp, height = 44.dp), contentAlignment = Alignment.Center) {
                             if (sending) {
                                 CircularProgressIndicator(Modifier.size(16.dp).clearAndSetSemantics {
-                                    contentDescription = "正在发送"
+                                    contentDescription = tr("正在发送")
                                 }, strokeWidth = 2.dp, color = DrawerAccent)
                             } else {
                                 Text("发送", color = if (canSend) EpisodeCommentsFooterColor else DrawerMuted,

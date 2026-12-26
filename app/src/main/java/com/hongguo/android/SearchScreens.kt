@@ -1,5 +1,6 @@
 package com.hongguo.android
 
+import com.hongguo.i18n.tr
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
@@ -37,7 +38,7 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
+import com.hongguo.i18n.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -256,11 +257,11 @@ private fun SearchHeroHeader(
                             .size(24.dp)
                             .clip(CircleShape)
                             .background(if (dark) palette.cream else Color(0xFFF0EAE4))
-                            .clickable(role = Role.Button, onClickLabel = "清空搜索词") { model.updateQuery("") }
+                            .clickable(role = Role.Button, onClickLabel = tr("清空搜索词")) { model.updateQuery("") }
                             .testTag("search_clear"),
                         contentAlignment = Alignment.Center,
                     ) {
-                        Icon(AppIcons.Close, contentDescription = "清空搜索词", tint = fieldMuted, modifier = Modifier.size(13.dp))
+                        Icon(AppIcons.Close, contentDescription = tr("清空搜索词"), tint = fieldMuted, modifier = Modifier.size(13.dp))
                     }
                 }
                 Box(
@@ -716,7 +717,7 @@ private fun SearchHistorySection(
             Row(
                 modifier = Modifier
                     .clip(RoundedCornerShape(8.dp))
-                    .clickable(role = Role.Button, onClickLabel = "清空搜索历史", onClick = onClear)
+                    .clickable(role = Role.Button, onClickLabel = tr("清空搜索历史"), onClick = onClear)
                     .padding(horizontal = 8.dp, vertical = 4.dp)
                     .testTag("search_history_clear"),
                 verticalAlignment = Alignment.CenterVertically,
@@ -739,7 +740,7 @@ private fun SearchHistorySection(
                 ) {
                     Row(
                         modifier = Modifier
-                            .clickable(role = Role.Button, onClickLabel = "搜索 $term") { onPick(term) }
+                            .clickable(role = Role.Button, onClickLabel = tr("搜索 $term")) { onPick(term) }
                             .padding(start = 12.dp, end = 6.dp, top = 6.dp, bottom = 6.dp),
                         verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(4.dp),
@@ -755,7 +756,7 @@ private fun SearchHistorySection(
                             modifier = Modifier
                                 .size(22.dp)
                                 .clip(CircleShape)
-                                .clickable(role = Role.Button, onClickLabel = "删除搜索记录 $term") { onRemove(term) },
+                                .clickable(role = Role.Button, onClickLabel = tr("删除搜索记录 $term")) { onRemove(term) },
                             contentAlignment = Alignment.Center,
                         ) {
                             Icon(AppIcons.Close, null, tint = Muted, modifier = Modifier.size(12.dp))
